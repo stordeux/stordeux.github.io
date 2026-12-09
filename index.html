@@ -412,7 +412,7 @@
         </p>
         <p class="who"><span data-l="fr">Avec</span><span data-l="en">With</span> <b>Rivtech</b></p>
         <p class="pub-links">
-          <a href="#eolienne-film"><span data-l="fr">Film : la SER selon l'angle des pales</span><span data-l="en">Movie: RCS versus blade angle</span></a>
+          <a href="#eolienne-film"><span data-l="fr">Films : la SER selon l'angle des pales, sans et avec sol</span><span data-l="en">Movies: RCS versus blade angle, without and with ground</span></a>
         </p>
       </div>
     </article>
@@ -420,13 +420,17 @@
 
   <h3 id="eolienne-film"><span data-l="fr">Éolienne : la SER selon l'angle des pales</span><span data-l="en">Wind turbine: radar cross-section versus blade angle</span></h3>
   <p>
-    <span data-l="fr">Le rotor tourne de 0 à 120° (il revient alors sur lui-même) en 48 positions. Pour chacune, SER bistatique en dBm² dans le plan du rotor (à gauche) et dans la coupe verticale le long du vent (à droite) ; en gris, la moyenne sur les 48 positions. Onde TM de 1,9 MHz plongeant de 10°, espace libre.</span>
-    <span data-l="en">The rotor turns from 0 to 120° (after which it repeats itself) in 48 positions. For each one, bistatic radar cross-section in dBsm in the rotor plane (left) and in the vertical cut along the wind (right); in grey, the average over the 48 positions. 1.9 MHz TM wave coming down at 10°, free space.</span>
+    <span data-l="fr">Le rotor tourne de 0 à 120° (il revient alors sur lui-même) en 48 positions. Pour chacune, SER bistatique en dBm² dans le plan du rotor (à gauche) et dans la coupe verticale le long du vent (à droite) ; en gris, la moyenne sur les 48 positions. Onde TM de 1,9 MHz plongeant de 10°, sans puis avec sol. Géométrie : CAO Aviato de Rivtech ; calcul : HYPERBO (Galerkin discontinu).</span>
+    <span data-l="en">The rotor turns from 0 to 120° (after which it repeats itself) in 48 positions. For each one, bistatic radar cross-section in dBsm in the rotor plane (left) and in the vertical cut along the wind (right); in grey, the average over the 48 positions. 1.9 MHz TM wave coming down at 10°, without then with ground. Geometry: Rivtech's Aviato CAD; computation: HYPERBO (discontinuous Galerkin).</span>
   </p>
   <div class="videos">
     <figure class="video-card">
       <video autoplay muted loop playsinline controls preload="auto" poster="videos/eolienne_ser_azimut_poster.png" width="1170" height="648" style="aspect-ratio: 1170 / 648"><source src="videos/eolienne_ser_azimut.mp4" type="video/mp4"></video>
-      <figcaption><span data-l="fr">Géométrie : CAO Aviato de Rivtech. Calcul : HYPERBO (Galerkin discontinu).</span><span data-l="en">Geometry: Rivtech's Aviato CAD. Computation: HYPERBO (discontinuous Galerkin).</span></figcaption>
+      <figcaption><span data-l="fr">Sans sol (espace libre) : SER monostatique de 37 à 40 dBm² selon l'angle des pales.</span><span data-l="en">Without ground (free space): monostatic RCS from 37 to 40 dBsm depending on the blade angle.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/eolienne_sol_ser_azimut_poster.png" width="1170" height="648" style="aspect-ratio: 1170 / 648"><source src="videos/eolienne_sol_ser_azimut.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Avec un sol conducteur parfait sous le mât : SER monostatique de 43 à 51 dBm² ; le sol ajoute 4,5 dB, et jusqu'à 10,5 dB quand une pale passe devant le mât. En tirets bleus : même position sans sol.</span><span data-l="en">With a perfectly conducting ground under the mast: monostatic RCS from 43 to 51 dBsm; the ground adds 4.5 dB, and up to 10.5 dB when a blade passes in front of the mast. Dashed blue: same position without ground.</span></figcaption>
     </figure>
   </div>
 
