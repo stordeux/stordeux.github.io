@@ -415,6 +415,19 @@
         </p>
       </div>
     </article>
+    <article class="real">
+      <a href="#drone-images"><img src="img/realisations/drone_maillages.jpg" alt="Drone hexacoptère dessiné dans la CAO Rivtech : maillage de surface et maillage volumique autour du drone" loading="lazy" width="1400" height="512"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Onde radio diffractée par un drone</span><span data-l="en">Radio wave scattered by a drone</span></h4>
+        <p>
+          <span data-l="fr">Drone hexacoptère d'un mètre d'envergure, conducteur, éclairé par une onde de 300 MHz (λ = 1 m). Géométrie : CAO Rivtech. Trois méthodes, dont le quasi-Trefftz et les équations intégrales, donnent la même SER à 0,02 dB près.</span>
+          <span data-l="en">A conducting one-metre hexacopter drone illuminated by a 300 MHz wave (λ = 1 m). Geometry: Rivtech CAD. Three methods, including quasi-Trefftz and integral equations, give the same radar cross-section to within 0.02 dB.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#drone-images"><span data-l="fr">Images : champ, courants, maillages</span><span data-l="en">Images: field, currents, meshes</span></a>
+        </p>
+      </div>
+    </article>
   </div>
 
   <h3 id="eolienne-film"><span data-l="fr">Éolienne avec sol : le champ et la SER selon l'angle des pales</span><span data-l="en">Wind turbine with ground: field and radar cross-section versus blade angle</span></h3>
@@ -437,6 +450,32 @@
     <li><span data-l="fr"><b>Un film = 48 calculs complets.</b> Chaque position des pales est un problème de Maxwell 3D en régime harmonique : maillage hybride de 30 500 éléments (tétraèdres courbes contre l'éolienne, cubes au loin), base quasi-Trefftz d'ordre 4, soit <b>2,1 millions d'inconnues complexes</b>, résolues par GMRES préconditionné par double balayage jusqu'à un résidu de 10<sup>−4</sup> (650 à 1 950 itérations selon la position). Avec sol, la frontière artificielle est doublée par ses images.</span><span data-l="en"><b>One movie = 48 full computations.</b> Each blade position is a 3D time-harmonic Maxwell problem: hybrid mesh of 30,500 elements (curved tetrahedra against the turbine, cubes further away), order-4 quasi-Trefftz basis, i.e. <b>2.1 million complex unknowns</b>, solved by GMRES with a double-sweep preconditioner down to a 10<sup>−4</sup> residual (650 to 1,950 iterations depending on the position). With ground, the artificial boundary is doubled by its images.</span></li>
     <li><span data-l="fr"><b>Sur cartes graphiques</b> (plateforme PlaFRIM) : deux cartes NVIDIA A100 calculent 14 positions en 31 minutes, soit 85 à 165 s de résolution par position ; huit cartes P100 en font 10 en 1 h 50. Les mêmes calculs sur processeurs coûtent environ 660 heures·cœur pour 24 positions.</span><span data-l="en"><b>On GPUs</b> (PlaFRIM platform): two NVIDIA A100 cards compute 14 positions in 31 minutes, i.e. 85 to 165 s of solve per position; eight P100 cards do 10 in 1 h 50. The same computations on CPUs cost about 660 core-hours for 24 positions.</span></li>
     <li><span data-l="fr"><b>Validation</b> : la SER calculée en quasi-Trefftz coïncide à 0,1 dB près avec un calcul volumique de référence d'ordre 3 (11 millions d'inconnues, 3 h 18 sur 32 cœurs) et avec un calcul par équations intégrales ; avec sol, à 0,1 dB d'une référence indépendante.</span><span data-l="en"><b>Validation</b>: the quasi-Trefftz RCS matches to within 0.1 dB an order-3 volume reference computation (11 million unknowns, 3 h 18 on 32 cores) and an integral-equation computation; with ground, within 0.1 dB of an independent reference.</span></li>
+  </ul>
+
+  <h3 id="drone-images"><span data-l="fr">Drone : le champ diffracté et les courants de surface</span><span data-l="en">Drone: scattered field and surface currents</span></h3>
+  <p>
+    <span data-l="fr">Drone hexacoptère d'un mètre d'envergure, seul dans l'espace libre, éclairé de face par une onde de 300 MHz (λ = 1 m), polarisation TE. Géométrie : CAO Rivtech.</span>
+    <span data-l="en">A one-metre hexacopter drone alone in free space, illuminated head-on by a 300 MHz wave (λ = 1 m), TE polarisation. Geometry: Rivtech CAD.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img src="img/realisations/drone_champ_te.jpg" alt="Champ électrique total autour du drone dans un plan vertical" loading="lazy" width="960" height="755" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Champ électrique total (partie réelle) dans un plan vertical passant par le drone ; l'onde arrive de la droite.</span><span data-l="en">Total electric field (real part) in a vertical plane through the drone; the wave comes from the right.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/drone_courants_te.jpg" alt="Courants induits à la surface du drone" loading="lazy" width="937" height="540" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Courants induits à la surface du drone (dB) : les bras alignés avec le champ électrique portent les plus forts courants.</span><span data-l="en">Currents induced on the drone surface (dB): the arms aligned with the electric field carry the strongest currents.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/drone_maillages.jpg" alt="Maillage de surface du drone et maillage volumique autour" loading="lazy" width="1400" height="512" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">À gauche, le maillage de surface du drone (équations intégrales) ; à droite, une coupe du maillage volumique, raffiné contre le drone.</span><span data-l="en">Left: the drone surface mesh (integral equations); right: a cut of the volume mesh, refined near the drone.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Puissance de calcul</span><span data-l="en">Computing power</span></b></p>
+  <ul>
+    <li><span data-l="fr"><b>Calcul volumique de référence</b> (plateforme PlaFRIM) : 28 millions d'inconnues, 10 h 56 sur 32 cœurs d'un nœud grande mémoire, 353 Go de mémoire au plus fort.</span><span data-l="en"><b>Reference volume computation</b> (PlaFRIM platform): 28 million unknowns, 10 h 56 on 32 cores of a large-memory node, 353 GB peak memory.</span></li>
+    <li><span data-l="fr"><b>Équations intégrales</b> : 43 749 inconnues, 3 min 25 s sur 32 cœurs.</span><span data-l="en"><b>Integral equations</b>: 43,749 unknowns, 3 min 25 s on 32 cores.</span></li>
+    <li><span data-l="fr"><b>Validation</b> : trois méthodes, dont le quasi-Trefftz, concordent à 0,02 dB près sur la SER.</span><span data-l="en"><b>Validation</b>: three methods, including quasi-Trefftz, agree to within 0.02 dB on the radar cross-section.</span></li>
   </ul>
 
   <h3><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h3>
