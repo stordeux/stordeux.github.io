@@ -424,7 +424,7 @@
           <span data-l="en">A conducting one-metre hexacopter drone illuminated by a 300 MHz wave (λ = 1 m). Geometry: Rivtech CAD. Three methods, including quasi-Trefftz and integral equations, give the same radar cross-section to within 0.02 dB.</span>
         </p>
         <p class="pub-links">
-          <a href="#drone-images"><span data-l="fr">Images : champ, courants, maillages</span><span data-l="en">Images: field, currents, meshes</span></a>
+          <a href="#drone-images"><span data-l="fr">Film et images : champ, courants, maillages</span><span data-l="en">Movie and images: field, currents, meshes</span></a>
         </p>
       </div>
     </article>
@@ -459,6 +459,10 @@
   </p>
   <div class="videos">
     <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/drone_champ_poster.png" width="968" height="480" style="aspect-ratio: 968 / 480"><source src="videos/drone_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Champ électrique total (partie réelle) sur une période : à gauche, le plan horizontal du drone vu de dessus ; à droite, le plan vertical vu de côté. Calcul quasi-Trefftz.</span><span data-l="en">Total electric field (real part) over one period: left, the drone's horizontal plane seen from above; right, the vertical plane seen from the side. Quasi-Trefftz computation.</span></figcaption>
+    </figure>
+    <figure class="video-card">
       <img src="img/realisations/drone_champ_te.jpg" alt="Champ électrique total autour du drone dans un plan vertical" loading="lazy" width="1400" height="1100" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
       <figcaption><span data-l="fr">Champ électrique total (partie réelle) dans un plan vertical passant par le drone ; l'onde arrive de la droite.</span><span data-l="en">Total electric field (real part) in a vertical plane through the drone; the wave comes from the right.</span></figcaption>
     </figure>
@@ -474,6 +478,7 @@
   <p><b><span data-l="fr">Puissance de calcul</span><span data-l="en">Computing power</span></b></p>
   <ul>
     <li><span data-l="fr"><b>Calcul volumique de référence</b> (plateforme PlaFRIM) : 28 millions d'inconnues, 10 h 56 sur 32 cœurs d'un nœud grande mémoire, 353 Go de mémoire au plus fort.</span><span data-l="en"><b>Reference volume computation</b> (PlaFRIM platform): 28 million unknowns, 10 h 56 on 32 cores of a large-memory node, 353 GB peak memory.</span></li>
+    <li><span data-l="fr"><b>Film en quasi-Trefftz</b> (degré 3) : 73 118 éléments, 3,5 millions d'inconnues, résolues en 223 itérations de GMRES, 21 min sur 16 cœurs, 31 Go de mémoire. Le champ diffère de 0,2 % (norme L2) de celui des équations intégrales ; SER monostatique −12,36 contre −12,32 dBm².</span><span data-l="en"><b>Quasi-Trefftz movie</b> (degree 3): 73,118 elements, 3.5 million unknowns, solved in 223 GMRES iterations, 21 min on 16 cores, 31 GB of memory. The field differs by 0.2% (L2 norm) from the integral-equation one; monostatic RCS −12.36 versus −12.32 dBsm.</span></li>
     <li><span data-l="fr"><b>Équations intégrales</b> : 43 749 inconnues, 3 min 25 s sur 32 cœurs.</span><span data-l="en"><b>Integral equations</b>: 43,749 unknowns, 3 min 25 s on 32 cores.</span></li>
     <li><span data-l="fr"><b>Validation</b> : trois méthodes, dont le quasi-Trefftz, concordent à 0,02 dB près sur la SER.</span><span data-l="en"><b>Validation</b>: three methods, including quasi-Trefftz, agree to within 0.02 dB on the radar cross-section.</span></li>
   </ul>
