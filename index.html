@@ -454,6 +454,19 @@
         </p>
       </div>
     </article>
+    <article class="real">
+      <a href="#satellite"><img src="img/realisations/satellite_champ.jpg" alt="Champ électrique autour d'un satellite à deux panneaux et une parabole, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Onde radio diffractée par un satellite</span><span data-l="en">Radio wave scattered by a satellite</span></h4>
+        <p>
+          <span data-l="fr">Satellite conducteur à deux panneaux et une parabole, éclairé par une onde oblique. Le champ calculé par deux méthodes indépendantes, quasi-Trefftz et équations intégrales, concorde à moins de 1 % près.</span>
+          <span data-l="en">A conducting satellite with two panels and a dish, illuminated by an oblique wave. The field computed by two independent methods, quasi-Trefftz and integral equations, agrees to within 1%.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#satellite"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
+        </p>
+      </div>
+    </article>
   </div>
 
   <h3 id="eolienne-film"><span data-l="fr">Éolienne avec sol : le champ et la SER selon l'angle des pales</span><span data-l="en">Wind turbine with ground: field and radar cross-section versus blade angle</span></h3>
@@ -563,6 +576,23 @@
     <li><span data-l="fr"><b>Équations intégrales</b> (plateforme PlaFRIM) : maillage de surface à λ/20, 432 507 inconnues sans roquette et 465 120 avec les quatre roquettes.</span><span data-l="en"><b>Integral equations</b> (PlaFRIM platform): surface mesh at λ/20, 432,507 unknowns without rockets and 465,120 with the four rockets.</span></li>
     <li><span data-l="fr"><b>Film du champ</b> : 218 691 et 249 540 inconnues (maillage à λ/14), résolution en 15 et 22 min sur 16 cœurs, 20 et 25 Go de mémoire ; le champ est évalué en 80 067 points par configuration.</span><span data-l="en"><b>Field movie</b>: 218,691 and 249,540 unknowns (λ/14 mesh), solved in 15 and 22 min on 16 cores, 20 and 25 GB of memory; the field is evaluated at 80,067 points per configuration.</span></li>
     <li><span data-l="fr"><b>Convergence</b> : en passant d'un maillage à λ/14 à un maillage à λ/20, la SER change de moins de 0,04 dB.</span><span data-l="en"><b>Convergence</b>: going from a λ/14 to a λ/20 mesh changes the RCS by less than 0.04 dB.</span></li>
+  </ul>
+
+  <h3 id="satellite"><span data-l="fr">Satellite : le champ autour des panneaux et de la parabole</span><span data-l="en">Satellite: the field around the panels and the dish</span></h3>
+  <div class="videos">
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/satellite_champ_poster.png" width="968" height="480" style="aspect-ratio: 968 / 480"><source src="videos/satellite_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Champ électrique total sur un tour de phase. L'onde arrive du côté de la parabole, inclinée de 30° par rapport à la verticale. À gauche, le plan qui passe par les deux panneaux et la parabole ; à droite, le plan perpendiculaire, qui passe par la plate-forme et la parabole. Chaque carré mesure deux longueurs d'onde et demie de côté.</span><span data-l="en">Total electric field over one phase cycle. The wave comes from the dish side, tilted 30° from the vertical. Left: the plane through both panels and the dish; right: the perpendicular plane, through the platform and the dish. Each square is two and a half wavelengths wide.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/satellite_geometrie.jpg" alt="Satellite maillé en surface : plate-forme cubique, deux panneaux, parabole sur un mât" loading="lazy" width="865" height="663" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">La géométrie : plate-forme, deux panneaux et une parabole sur un mât, tout en métal. Le calcul est fait sur une maquette d'un mètre d'envergure, soit 1,6 longueur d'onde ; c'est la même taille, mesurée en longueurs d'onde, qu'un satellite de 15 m éclairé à 32 MHz.</span><span data-l="en">The geometry: platform, two panels and a dish on a mast, all metallic. The computation is done on a one-metre-span model, i.e. 1.6 wavelengths; this is the same size, measured in wavelengths, as a 15 m satellite illuminated at 32 MHz.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Puissance de calcul</span><span data-l="en">Computing power</span></b></p>
+  <ul>
+    <li><span data-l="fr"><b>Film</b> (plateforme PlaFRIM) : quasi-Trefftz, 3,6 millions d'inconnues, 149 itérations, 16 min de résolution sur 16 cœurs.</span><span data-l="en"><b>Movie</b> (PlaFRIM platform): quasi-Trefftz, 3.6 million unknowns, 149 iterations, 16 min solve on 16 cores.</span></li>
+    <li><span data-l="fr"><b>Validation</b> : équations intégrales, 37 200 inconnues, 7 min sur 32 cœurs ; les deux champs diffèrent de 0,5 % (écart quadratique moyen sur les deux plans).</span><span data-l="en"><b>Validation</b>: integral equations, 37,200 unknowns, 7 min on 32 cores; the two fields differ by 0.5% (root-mean-square deviation over both planes).</span></li>
   </ul>
 
   <h3><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h3>
