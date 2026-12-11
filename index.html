@@ -32,6 +32,7 @@
       <li><a href="#encadrement"><span data-l="fr">Encadrement</span><span data-l="en">Students</span></a></li>
       <li><a href="#enseignement"><span data-l="fr">Enseignement</span><span data-l="en">Teaching</span></a></li>
       <li><a href="#codes">Codes</a></li>
+      <li><a href="#methodes"><span data-l="fr">Méthodes</span><span data-l="en">Methods</span></a></li>
       <li><a href="#parcours"><span data-l="fr">Parcours</span><span data-l="en">CV</span></a></li>
     </ul>
     <button id="lang-toggle" class="lang" type="button" aria-label="Changer de langue / Switch language">
@@ -651,6 +652,31 @@
       <figcaption>Two-boundary integral equation: the field is radiated from the inner boundary Γ to the outer boundary Σ; the error is much smaller.</figcaption>
     </figure>
   </div>
+</section>
+
+<!-- ============ MÉTHODES ============ -->
+<section id="methodes" data-tab="methodes">
+  <h2><span data-l="fr">Méthodes</span><span data-l="en">Methods</span></h2>
+
+  <h3 id="methodes-quasi-trefftz"><span data-l="fr">Convergence de la méthode quasi-Trefftz à base polynomiale de Lise-Marie Imbert-Gérard</span><span data-l="en">Convergence of Lise-Marie Imbert-Gérard's polynomial quasi-Trefftz method</span></h3>
+  <p>
+    <span data-l="fr">Les fonctions de base quasi-Trefftz polynomiales sont des polynômes de degré <i>p</i> qui résolvent localement, au sens de Taylor, les équations de l'acoustique en milieu variable. Cas test 2D : milieu 1/c² = 1 + 0,8 x, ω = 4, dont la solution exacte est une fonction d'Airy, sur le carré [−1, 1]² avec des données exactes au bord.</span>
+    <span data-l="en">Polynomial quasi-Trefftz basis functions are polynomials of degree <i>p</i> that solve the acoustic equations in a varying medium locally, in the Taylor sense. 2D test case: medium 1/c² = 1 + 0.8 x, ω = 4, whose exact solution is an Airy function, on the square [−1, 1]² with exact boundary data.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_qt_convergence_airy_fr.png" alt="Erreur L² relative en fonction du pas du maillage, pour les degrés p = 1 à 8" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_qt_convergence_airy_en.png" alt="Relative L² error versus mesh size, for degrees p = 1 to 8" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Erreur L² relative sur la pression et la vitesse en fonction du pas du maillage. L'erreur décroît comme h<sup>p+1</sup> : pentes mesurées 2,0 / 3,0 / 4,0 / 5,0 / 5,9 / 6,9 pour p = 1 à 6. Dès p = 6, l'erreur descend jusqu'au palier de l'arithmétique double précision, vers 10<sup>−14</sup>, avec quelques centaines de milliers d'inconnues seulement ; pour p = 7 et 8, ce palier est atteint avant le régime asymptotique.</span><span data-l="en">Relative L² error on pressure and velocity versus mesh size. The error decreases as h<sup>p+1</sup>: measured slopes 2.0 / 3.0 / 4.0 / 5.0 / 5.9 / 6.9 for p = 1 to 6. From p = 6 on, the error goes down to the double-precision round-off plateau, about 10<sup>−14</sup>, with only a few hundred thousand unknowns; for p = 7 and 8, this plateau is reached before the asymptotic regime.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Références</span><span data-l="en">References</span></b></p>
+  <ul class="plain">
+    <li>L.-M. Imbert-Gérard, A. Lagardère, G. Sylvand, S. Tordeux, <i>Quasi-Trefftz spaces for a first-order formulation of the Helmholtz equation</i>, arXiv:2509.08936. <a href="https://doi.org/10.48550/arXiv.2509.08936" target="_blank" rel="noopener">doi</a></li>
+    <li>L.-M. Imbert-Gérard, A. Moiola, P. Stocker, <i>A space–time quasi-Trefftz DG method for the wave equation with piecewise-smooth coefficients</i>, Math. Comp. 92 (2023), 1211–1249. <a href="https://doi.org/10.1090/mcom/3786" target="_blank" rel="noopener">doi</a></li>
+    <li>L.-M. Imbert-Gérard, A. Moiola, C. Perinati, P. Stocker, <i>Polynomial quasi-Trefftz DG for PDEs with smooth coefficients: elliptic problems</i>, IMA J. Numer. Anal. 45 (2025), 3473–3506. <a href="https://doi.org/10.1093/imanum/drae094" target="_blank" rel="noopener">doi</a></li>
+    <li>L.-M. Imbert-Gérard, B. Després, <i>A generalized plane-wave numerical method for smooth nonconstant coefficients</i>, IMA J. Numer. Anal. 34 (2014), 1072–1103. <a href="https://doi.org/10.1093/imanum/drt030" target="_blank" rel="noopener">doi</a></li>
+  </ul>
 </section>
 
 <!-- ============ PARCOURS ============ -->
