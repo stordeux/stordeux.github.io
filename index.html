@@ -428,6 +428,19 @@
         </p>
       </div>
     </article>
+    <article class="real">
+      <a href="#antennes"><img src="img/realisations/antenne_luneburg_geometrie.jpg" alt="Coupe de la lentille de Luneburg à dix coquilles, avec des rayons" loading="lazy" width="1400" height="640"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Antennes : cornets et lentille de Luneburg</span><span data-l="en">Antennas: horns and Luneburg lens</span></h4>
+        <p>
+          <span data-l="fr">Cornets pyramidaux en bande X (10 GHz), de 12 à 20 dBi, et lentille de Luneburg de 9 cm. Pour le grand cornet, deux méthodes indépendantes, quasi-Trefftz et équations intégrales, donnent le même diagramme à 0,02 dB près ; pour la lentille, le calcul rejoint la solution exacte à 0,04 dB près.</span>
+          <span data-l="en">X-band pyramidal horns (10 GHz), from 12 to 20 dBi, and a 9 cm Luneburg lens. For the large horn, two independent methods, quasi-Trefftz and integral equations, give the same pattern within 0.02 dB; for the lens, the computation matches the exact solution within 0.04 dB.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#antennes"><span data-l="fr">Géométries et diagrammes</span><span data-l="en">Geometries and patterns</span></a>
+        </p>
+      </div>
+    </article>
   </div>
 
   <h3 id="eolienne-film"><span data-l="fr">Éolienne avec sol : le champ et la SER selon l'angle des pales</span><span data-l="en">Wind turbine with ground: field and radar cross-section versus blade angle</span></h3>
@@ -481,6 +494,36 @@
     <li><span data-l="fr"><b>Film en quasi-Trefftz</b> (degré 3) : 73 118 éléments, 3,5 millions d'inconnues, résolues en 223 itérations de GMRES, 21 min sur 16 cœurs, 31 Go de mémoire. Le champ diffère de 0,2 % (norme L2) de celui des équations intégrales ; SER monostatique −12,36 contre −12,32 dBm².</span><span data-l="en"><b>Quasi-Trefftz movie</b> (degree 3): 73,118 elements, 3.5 million unknowns, solved in 223 GMRES iterations, 21 min on 16 cores, 31 GB of memory. The field differs by 0.2% (L2 norm) from the integral-equation one; monostatic RCS −12.36 versus −12.32 dBsm.</span></li>
     <li><span data-l="fr"><b>Équations intégrales</b> : 43 749 inconnues, 3 min 25 s sur 32 cœurs.</span><span data-l="en"><b>Integral equations</b>: 43,749 unknowns, 3 min 25 s on 32 cores.</span></li>
     <li><span data-l="fr"><b>Validation</b> : trois méthodes, dont le quasi-Trefftz, concordent à 0,02 dB près sur la SER.</span><span data-l="en"><b>Validation</b>: three methods, including quasi-Trefftz, agree to within 0.02 dB on the radar cross-section.</span></li>
+  </ul>
+
+  <h3 id="antennes"><span data-l="fr">Antennes : cornets en bande X et lentille de Luneburg</span><span data-l="en">Antennas: X-band horns and Luneburg lens</span></h3>
+  <div class="videos">
+    <figure class="video-card">
+      <img src="img/realisations/antenne_cornet_geometrie.jpg" alt="Trois cornets pyramidaux en bande X maillés en surface" loading="lazy" width="1400" height="620" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Trois cornets pyramidaux en bande X, de 12 à 20 dBi, dessinés d'après le manuel et maillés en surface. Le plus grand mesure 13 × 10 cm d'ouverture, soit quatre longueurs d'onde et demie à 10 GHz.</span><span data-l="en">Three X-band pyramidal horns, from 12 to 20 dBi, designed from the textbook and meshed on their surface. The largest has a 13 × 10 cm aperture, four and a half wavelengths at 10 GHz.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/antenne_cornet_diagramme.jpg" alt="Diagramme de rayonnement du grand cornet, plans E et H" loading="lazy" width="1400" height="660" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Diagramme de rayonnement du grand cornet à 10 GHz, calculé par deux méthodes indépendantes, l'une volumique (quasi-Trefftz), l'autre surfacique (équations intégrales). Les courbes se superposent à 0,02 dB près, pour une directivité de 20,0 dBi.</span><span data-l="en">Radiation pattern of the large horn at 10 GHz, computed by two independent methods, one volumetric (quasi-Trefftz), the other surface-based (integral equations). The curves agree within 0.02 dB, for a directivity of 20.0 dBi.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/antenne_luneburg_geometrie.jpg" alt="Coupe de la lentille de Luneburg à dix coquilles, avec des rayons" loading="lazy" width="1400" height="640" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Lentille de Luneburg de 9 cm faite de dix coquilles, plus réfringentes au centre qu'au bord. Elle transforme l'onde sphérique d'une petite source posée sur sa surface en un faisceau. Les rayons sont une illustration ; les résultats viennent du calcul d'ondes complet.</span><span data-l="en">A 9 cm Luneburg lens made of ten shells, denser at the centre than at the edge. It turns the spherical wave of a small source placed on its surface into a beam. The rays are only an illustration; the results come from the full-wave computation.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/antenne_luneburg_diagramme.jpg" alt="Diagramme de rayonnement de la lentille de Luneburg, plans E et H" loading="lazy" width="1400" height="660" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Diagramme de rayonnement de la lentille à 10 GHz : calcul par éléments finis d'ordre 3 (bleu) et solution exacte de la sphère à couches (orange). Les deux s'accordent à 0,04 dB près, pour une directivité de 15,2 dBi. Le fort rayonnement vers l'arrière n'est pas une erreur : la petite source nue rayonne aussi du côté opposé à la lentille.</span><span data-l="en">Radiation pattern of the lens at 10 GHz: order-3 finite-element computation (blue) and exact solution of the layered sphere (orange). They agree within 0.04 dB, for a directivity of 15.2 dBi. The strong backward radiation is not an error: the bare small source also radiates away from the lens.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/luneburg_champ_poster.png" width="808" height="400" style="aspect-ratio: 808 / 400"><source src="videos/luneburg_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">La même lentille éclairée par une onde plane venant de la gauche : elle la focalise en un point de sa surface, à droite. Champ électrique sur un tour de phase, dans le plan médian ; à gauche le calcul, à droite la solution exacte. L'écart est de 0,2 %.</span><span data-l="en">The same lens illuminated by a plane wave coming from the left: it focuses it onto a point of its surface, on the right. Electric field over one phase cycle, in the mid-plane; computation on the left, exact solution on the right. They differ by 0.2%.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Puissance de calcul</span><span data-l="en">Computing power</span></b></p>
+  <ul>
+    <li><span data-l="fr"><b>Grand cornet</b> (plateforme PlaFRIM) : quasi-Trefftz de degré 5, 37,6 millions d'inconnues ; équations intégrales, 101 322 inconnues. Directivité sur l'axe 19,988 et 19,985 dBi.</span><span data-l="en"><b>Large horn</b> (PlaFRIM platform): degree-5 quasi-Trefftz, 37.6 million unknowns; integral equations, 101,322 unknowns. On-axis directivity 19.988 and 19.985 dBi.</span></li>
+    <li><span data-l="fr"><b>Lentille de Luneburg</b> : éléments finis d'ordre 3, 26,8 millions d'inconnues ; en réception, le quasi-Trefftz de degré 4 est à 0,013 dB de la solution exacte.</span><span data-l="en"><b>Luneburg lens</b>: order-3 finite elements, 26.8 million unknowns; in reception, degree-4 quasi-Trefftz is within 0.013 dB of the exact solution.</span></li>
+    <li><span data-l="fr"><b>Film de la lentille</b> : 3,0 millions d'inconnues, 89 itérations, 9 min de résolution sur 16 cœurs ; écart au champ exact 0,17 % sur le plan, 0,019 dB en champ lointain.</span><span data-l="en"><b>Lens film</b>: 3.0 million unknowns, 89 iterations, 9 min solve on 16 cores; deviation from the exact field 0.17% on the plane, 0.019 dB in the far field.</span></li>
   </ul>
 
   <h3><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h3>
