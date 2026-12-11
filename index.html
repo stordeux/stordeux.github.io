@@ -469,6 +469,19 @@
         </p>
       </div>
     </article>
+    <article class="real">
+      <a href="#bouddha"><img src="img/realisations/bouddha_champ.jpg" alt="Onde sonore autour d'une statue du Bouddha, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Une onde sonore autour d'une statue</span><span data-l="en">A sound wave around a statue</span></h4>
+        <p>
+          <span data-l="fr">Onde sonore de 1,9 kHz autour du « Cosmic Buddha » (1,51 m), d'après son relevé laser. Deux méthodes indépendantes, quasi-Trefftz et équations intégrales, concordent à 0,6 % près sur le champ et à 0,07 dB près sur la SER acoustique. Modèle 3D : Smithsonian, CC0.</span>
+          <span data-l="en">A 1.9 kHz sound wave around the "Cosmic Buddha" (1.51 m), from its laser scan. Two independent methods, quasi-Trefftz and integral equations, agree within 0.6% on the field and 0.07 dB on the acoustic cross-section. 3D model: Smithsonian, CC0.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#bouddha"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
+        </p>
+      </div>
+    </article>
   </div>
 
   <h3 id="eolienne-film"><span data-l="fr">Éolienne avec sol : le champ et la SER selon l'angle des pales</span><span data-l="en">Wind turbine with ground: field and radar cross-section versus blade angle</span></h3>
@@ -604,6 +617,23 @@
     <li><span data-l="fr"><b>Film</b> (plateforme PlaFRIM) : quasi-Trefftz, 3,6 millions d'inconnues, 149 itérations, 16 min de résolution sur 16 cœurs.</span><span data-l="en"><b>Movie</b> (PlaFRIM platform): quasi-Trefftz, 3.6 million unknowns, 149 iterations, 16 min solve on 16 cores.</span></li>
     <li><span data-l="fr"><b>Validation</b> : équations intégrales, 37 200 inconnues, 7 min sur 32 cœurs ; les deux champs diffèrent de 0,5 % (écart quadratique moyen sur les deux plans).</span><span data-l="en"><b>Validation</b>: integral equations, 37,200 unknowns, 7 min on 32 cores; the two fields differ by 0.5% (root-mean-square deviation over both planes).</span></li>
     <li><span data-l="fr"><b>SER</b> : en rétrodiffusion, −11,6 dBm² pour la maquette, soit environ +11,9 dBm² pour le satellite réel à 32 MHz. Les deux méthodes concordent à 0,3 dB près.</span><span data-l="en"><b>Radar cross-section</b>: backscattering −11.6 dBm² for the model, i.e. about +11.9 dBm² for the real satellite at 32 MHz. The two methods agree within 0.3 dB.</span></li>
+  </ul>
+
+  <h3 id="bouddha"><span data-l="fr">Onde sonore autour du « Cosmic Buddha »</span><span data-l="en">Sound wave around the "Cosmic Buddha"</span></h3>
+  <div class="videos">
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/bouddha_champ_poster.png" width="968" height="480" style="aspect-ratio: 968 / 480"><source src="videos/bouddha_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Pression totale d'une onde sonore de 1,9 kHz (longueur d'onde 17,5 cm) autour de la statue, sur un tour de phase ; l'onde arrive de face en plongeant de 15°, la statue est traitée comme une paroi rigide. À gauche, le plan vertical de profil ; à droite, un plan horizontal à 35 cm de hauteur, vu de dessus. La coupe de la statue est en gris foncé, le reste de sa silhouette en gris transparent.</span><span data-l="en">Total pressure of a 1.9 kHz sound wave (17.5 cm wavelength) around the statue, over one phase cycle; the wave comes from the front, coming down at 15°, and the statue is treated as a rigid wall. Left: the vertical profile plane; right: a horizontal plane 35 cm high, seen from above. The cut of the statue is dark grey, the rest of its silhouette transparent grey.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/bouddha_geometrie.jpg" alt="Relevé laser de la statue du Cosmic Buddha" loading="lazy" width="500" height="875" style="display:block;width:100%;max-width:300px;margin:0 auto;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Le relevé laser (150 000 triangles) du « Cosmic Buddha », Chine, dynastie des Qi du Nord (550-577), Smithsonian National Museum of Asian Art, F1923.15, mis à disposition en CC0 : <a href="https://asia.si.edu/object/F1923.15/">notice</a>, <a href="https://3d.si.edu/object/3d/buddha-draped-robes-portraying-realms-desire:d8c62be8-4ebc-11ea-b77f-2e728ce88125">modèle 3D</a>.</span><span data-l="en">Laser scan (150,000 triangles) of the "Cosmic Buddha", China, Northern Qi dynasty (550-577), Smithsonian National Museum of Asian Art, F1923.15, released under CC0: <a href="https://asia.si.edu/object/F1923.15/">record</a>, <a href="https://3d.si.edu/object/3d/buddha-draped-robes-portraying-realms-desire:d8c62be8-4ebc-11ea-b77f-2e728ce88125">3D model</a>.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Puissance de calcul</span><span data-l="en">Computing power</span></b></p>
+  <ul>
+    <li><span data-l="fr"><b>Film</b> (plateforme PlaFRIM) : quasi-Trefftz, 2,9 millions d'inconnues, 200 itérations, 22 min sur 16 cœurs.</span><span data-l="en"><b>Movie</b> (PlaFRIM platform): quasi-Trefftz, 2.9 million unknowns, 200 iterations, 22 min on 16 cores.</span></li>
+    <li><span data-l="fr"><b>Validation</b> : équations intégrales, 36 002 inconnues, 42 min sur 32 cœurs ; écart de 0,6 % sur le champ et de 0,07 dB sur la SER acoustique.</span><span data-l="en"><b>Validation</b>: integral equations, 36,002 unknowns, 42 min on 32 cores; 0.6% deviation on the field and 0.07 dB on the acoustic cross-section.</span></li>
   </ul>
 
   <h3><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h3>
