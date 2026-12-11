@@ -441,6 +441,19 @@
         </p>
       </div>
     </article>
+    <article class="real">
+      <a href="#avion-ser"><img src="img/realisations/avion_maillage.jpg" alt="Avion de chasse jouet et ses quatre roquettes jouets, maillés en surface" loading="lazy" width="1400" height="690"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Avion jouet : ce que quatre roquettes changent à la SER</span><span data-l="en">Toy aircraft: what four rockets do to the radar cross-section</span></h4>
+        <p>
+          <span data-l="fr">Avion de chasse jouet de 19 m, dessiné par nos soins d'après des cotes publiques, éclairé par le flanc à 300 MHz (λ = 1 m). Quatre roquettes jouets sous les ailes font passer la SER vue de la source de 8,5 à 19,2 dBm² en polarisation verticale, soit +10,7 dB.</span>
+          <span data-l="en">A 19 m toy fighter jet, designed in-house from public dimensions, lit from the side at 300 MHz (λ = 1 m). Four toy rockets under the wings raise the RCS seen from the source from 8.5 to 19.2 dBm² in vertical polarization, i.e. +10.7 dB.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#avion-ser"><span data-l="fr">Film du champ et diagrammes de SER</span><span data-l="en">Field movie and RCS patterns</span></a>
+        </p>
+      </div>
+    </article>
   </div>
 
   <h3 id="eolienne-film"><span data-l="fr">Éolienne avec sol : le champ et la SER selon l'angle des pales</span><span data-l="en">Wind turbine with ground: field and radar cross-section versus blade angle</span></h3>
@@ -524,6 +537,32 @@
     <li><span data-l="fr"><b>Grand cornet</b> (plateforme PlaFRIM) : quasi-Trefftz de degré 5, 37,6 millions d'inconnues ; équations intégrales, 101 322 inconnues. Directivité sur l'axe 19,988 et 19,985 dBi.</span><span data-l="en"><b>Large horn</b> (PlaFRIM platform): degree-5 quasi-Trefftz, 37.6 million unknowns; integral equations, 101,322 unknowns. On-axis directivity 19.988 and 19.985 dBi.</span></li>
     <li><span data-l="fr"><b>Lentille de Luneburg</b> : éléments finis d'ordre 3, 26,8 millions d'inconnues ; en réception, le quasi-Trefftz de degré 4 est à 0,013 dB de la solution exacte.</span><span data-l="en"><b>Luneburg lens</b>: order-3 finite elements, 26.8 million unknowns; in reception, degree-4 quasi-Trefftz is within 0.013 dB of the exact solution.</span></li>
     <li><span data-l="fr"><b>Film de la lentille</b> : 3,0 millions d'inconnues, 89 itérations, 9 min de résolution sur 16 cœurs ; écart au champ exact 0,17 % sur le plan, 0,019 dB en champ lointain.</span><span data-l="en"><b>Lens film</b>: 3.0 million unknowns, 89 iterations, 9 min solve on 16 cores; deviation from the exact field 0.17% on the plane, 0.019 dB in the far field.</span></li>
+  </ul>
+
+  <h3 id="avion-ser"><span data-l="fr">Avion jouet : le champ et la SER, sans et avec roquettes</span><span data-l="en">Toy aircraft: field and radar cross-section, without and with rockets</span></h3>
+  <p>
+    <span data-l="fr">Onde de 300 MHz arrivant par le flanc gauche, au ras de l'horizon. SER bistatique dans le plan vertical perpendiculaire à l'avion, en polarisation verticale (V) et horizontale (H).</span>
+    <span data-l="en">300 MHz wave coming from the left side, at grazing incidence. Bistatic RCS in the vertical plane perpendicular to the aircraft, in vertical (V) and horizontal (H) polarization.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/avion_champ_poster.png" width="1128" height="754" style="aspect-ratio: 1128 / 754"><source src="videos/avion_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Champ électrique total (composante verticale, partie réelle) sur une période, polarisation V. À gauche sans roquette, à droite avec les quatre roquettes. En haut, le plan vertical qui passe par les roquettes, vu de face (l'onde arrive par la droite) ; en bas, un plan horizontal 1 m sous l'avion, vu de dessus (l'onde arrive par le haut). On voit l'ombre et les franges derrière l'avion, et la perturbation locale autour des roquettes.</span><span data-l="en">Total electric field (vertical component, real part) over one period, V polarization. Left without rockets, right with the four rockets. Top: the vertical plane through the rockets, seen from the front (the wave comes from the right); bottom: a horizontal plane 1 m below the aircraft, seen from above (the wave comes from the top). The shadow and fringes behind the aircraft and the local disturbance around the rockets are visible.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/avion_ser_roquettes.jpg" alt="SER bistatique de l'avion jouet sans et avec quatre roquettes" loading="lazy" width="1400" height="560" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Sans roquette (bleu) et avec quatre roquettes jouets (orange). Vue depuis la source, la SER passe de 8,5 à 19,2 dBm² en polarisation V (+10,7 dB) et de 8,9 à 13,7 dBm² en polarisation H (+4,8 dB).</span><span data-l="en">Without rockets (blue) and with four toy rockets (orange). Seen from the source, the RCS rises from 8.5 to 19.2 dBm² in V polarization (+10.7 dB) and from 8.9 to 13.7 dBm² in H polarization (+4.8 dB).</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/avion_ser_revetement.jpg" alt="SER bistatique de l'avion jouet en métal nu et avec un revêtement jouet" loading="lazy" width="1400" height="560" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Le même avion à quatre roquettes, en métal nu (orange) ou recouvert d'une couche jouet de 5 mm (vert). Vers la source, la SER baisse de 2,1 dB en polarisation V mais monte de 1,7 dB en H : une couche mince change le diagramme, pas toujours dans le sens espéré. Elle ne s'improvise pas, elle se calcule.</span><span data-l="en">The same four-rocket aircraft, bare metal (orange) or covered with a 5 mm toy coating (green). Towards the source, the RCS drops by 2.1 dB in V polarization but rises by 1.7 dB in H: a thin coating reshapes the pattern, not always in the hoped-for direction. It has to be computed, not guessed.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Puissance de calcul</span><span data-l="en">Computing power</span></b></p>
+  <ul>
+    <li><span data-l="fr"><b>Équations intégrales</b> (plateforme PlaFRIM) : maillage de surface à λ/20, 432 507 inconnues sans roquette et 465 120 avec les quatre roquettes.</span><span data-l="en"><b>Integral equations</b> (PlaFRIM platform): surface mesh at λ/20, 432,507 unknowns without rockets and 465,120 with the four rockets.</span></li>
+    <li><span data-l="fr"><b>Film du champ</b> : 218 691 et 249 540 inconnues (maillage à λ/14), résolution en 15 et 22 min sur 16 cœurs, 20 et 25 Go de mémoire ; le champ est évalué en 80 067 points par configuration.</span><span data-l="en"><b>Field movie</b>: 218,691 and 249,540 unknowns (λ/14 mesh), solved in 15 and 22 min on 16 cores, 20 and 25 GB of memory; the field is evaluated at 80,067 points per configuration.</span></li>
+    <li><span data-l="fr"><b>Convergence</b> : en passant d'un maillage à λ/14 à un maillage à λ/20, la SER change de moins de 0,04 dB.</span><span data-l="en"><b>Convergence</b>: going from a λ/14 to a λ/20 mesh changes the RCS by less than 0.04 dB.</span></li>
   </ul>
 
   <h3><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h3>
