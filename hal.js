@@ -37,6 +37,8 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  // citationRef_s de HAL contient des <i>…</i> (titre de revue) : on les garde, tout le reste est échappé
+  function escRef(s) { return esc(s).replace(/&lt;(\/?)i&gt;/g, '<$1i>'); }
   function norm(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
 
   function authors(list) {
@@ -78,7 +80,7 @@
       html += '<li class="cat-' + d.cat + '">' +
         '<div class="pub-title"><span class="badge">' + esc(t(catLabel.fr, catLabel.en)) + '</span>' + esc(d.title) + '</div>' +
         '<div class="pub-meta">' + authors(d.authors) + '</div>' +
-        '<div class="pub-meta">' + esc(d.ref) + '<span class="pub-links">' + links + '</span></div>' +
+        '<div class="pub-meta">' + escRef(d.ref) + '<span class="pub-links">' + links + '</span></div>' +
         '</li>';
     });
     if (year !== null) html += '</ol>';

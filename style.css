@@ -200,7 +200,8 @@ address { font-style: normal; }
   margin: 1.6rem 0 .6rem; display: flex; align-items: center; gap: .75rem;
 }
 .pub-year::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-ol.pubs { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+ol.pubs { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+ol.pubs li { min-width: 0; overflow-wrap: anywhere; }
 ol.pubs li {
   background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--cat, var(--accent));
   border-radius: 10px; padding: .7rem 1rem; box-shadow: var(--shadow);
@@ -208,7 +209,7 @@ ol.pubs li {
 .pub-title { font-weight: 500; }
 .pub-meta { color: var(--muted); font-size: .9rem; }
 .pub-meta b { color: var(--text); font-weight: 600; }
-.pub-links { font-size: .85rem; display: inline-flex; gap: .7rem; margin-left: .4rem; font-weight: 500; }
+.pub-links { font-size: .85rem; display: inline-flex; flex-wrap: wrap; gap: .7rem; margin-left: .4rem; font-weight: 500; }
 .badge {
   font-size: .68rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
   color: #fff; background: var(--cat, var(--accent)); border-radius: 4px; padding: .1rem .4rem; margin-right: .45rem;
