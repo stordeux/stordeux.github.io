@@ -62,13 +62,14 @@ a:hover { text-decoration: underline; }
 
 /* ---------- Barre d'onglets ---------- */
 .topbar { position: sticky; top: 0; z-index: 10; background: var(--nav); box-shadow: 0 2px 10px rgba(0,0,0,.15); }
+.topbar .wrap { max-width: 1120px; }
 .topbar-in { display: flex; align-items: center; gap: 1rem; height: 3.4rem; }
 .brand { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 1.1rem; color: #fff; white-space: nowrap; }
 .brand:hover { text-decoration: none; }
 .menu { display: flex; gap: .25rem; list-style: none; margin: 0 0 0 auto; padding: 0; overflow-x: auto; scrollbar-width: none; }
 .menu::-webkit-scrollbar { display: none; }
 .menu a {
-  display: block; padding: .45rem .8rem; border-radius: 8px;
+  display: block; padding: .45rem .65rem; border-radius: 8px;
   color: var(--nav-text); font-size: .9rem; font-weight: 500; white-space: nowrap;
   transition: background .15s, color .15s;
 }
@@ -283,3 +284,5 @@ ul.themes ul.talklinks li {
   background: none; border: 0; border-radius: 0; box-shadow: none;
 }
 ul.themes ul.talklinks li::before { content: "▸"; position: absolute; left: 0; top: 0; color: var(--warm); }
+.valid th, .valid td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #dde3ea; vertical-align: top; }
+.valid th { font-weight: 600; }
