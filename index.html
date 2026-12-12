@@ -355,8 +355,22 @@
   </p>
   <p style="margin:.6em 0 .6em 1.5em;font-size:1.05em">−iω <i>c</i>(<b>x</b>)<sup>−2</sup> <i>p</i> + div <b>v</b> = 0, &nbsp; −iω <b>v</b> + ∇<i>p</i> = 0 &nbsp; <span data-l="fr">dans</span><span data-l="en">in</span> Ω, &nbsp; <span data-l="fr">avec</span><span data-l="en">with</span> &nbsp; 1/<i>c</i>(<b>x</b>)² = 1 + 0,8 <i>x</i><sub>1</sub>, &nbsp; ω = 4,</p>
   <p>
-    <span data-l="fr">soit, pour la pression seule, l'équation de Helmholtz à coefficient variable</span>
-    <span data-l="en">that is, for the pressure alone, the Helmholtz equation with a varying coefficient</span>
+    <span data-l="fr">C'est la forme en fréquence d'un système hyperbolique symétrique (au sens de Friedrichs) : en posant</span>
+    <span data-l="en">This is the frequency-domain form of a symmetric hyperbolic system (in the sense of Friedrichs): setting</span>
+  </p>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:.8em 2em;margin:.6em 0;font-size:1.05em"><math><mrow><mrow><mi>u</mi><mo>=</mo><mrow><mo>(</mo><mtable><mtr><mtd><mi>p</mi></mtd></mtr><mtr><mtd><msub><mi>v</mi><mn>1</mn></msub></mtd></mtr><mtr><mtd><msub><mi>v</mi><mn>2</mn></msub></mtd></mtr></mtable><mo>)</mo></mrow></mrow></mrow></math><math><mrow><mi>M</mi><mo>=</mo><mrow><mo>(</mo><mtable><mtr><mtd><msup><mi>c</mi><mrow><mo>−</mo><mn>2</mn></mrow></msup></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo></mrow></mrow></math><math><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>=</mo><mrow><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></mrow></math><math><mrow><msub><mi>A</mi><mn>2</mn></msub><mo>=</mo><mrow><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></mrow></math></div>
+  <p>
+    <span data-l="fr">le système s'écrit</span>
+    <span data-l="en">the system reads</span>
+  </p>
+  <p style="margin:.6em 0 .6em 1.5em;font-size:1.05em">−iω <i>M</i>(<b>x</b>) <i>u</i> + <i>A</i><sub>1</sub> ∂<sub>1</sub><i>u</i> + <i>A</i><sub>2</sub> ∂<sub>2</sub><i>u</i> = 0,</p>
+  <p>
+    <span data-l="fr">avec <i>M</i> symétrique définie positive et <i>A</i><sub>1</sub>, <i>A</i><sub>2</sub> symétriques. C'est la transformée de Fourier en temps du système hyperbolique <i>M</i> ∂<sub><i>t</i></sub><i>u</i> + <i>A</i><sub>1</sub> ∂<sub>1</sub><i>u</i> + <i>A</i><sub>2</sub> ∂<sub>2</sub><i>u</i> = 0 (∂<sub><i>t</i></sub> devient −iω). Les méthodes volumiques de cette page discrétisent toutes cette forme du premier ordre. Le flux dans la direction <b>n</b> est <i>A</i>(<b>n</b>) <i>u</i> = <i>n</i><sub>1</sub><i>A</i><sub>1</sub><i>u</i> + <i>n</i><sub>2</sub><i>A</i><sub>2</sub><i>u</i> = (<b>v</b>·<b>n</b>, <i>p</i> <b>n</b>) ; relativement à <i>M</i>, ses valeurs propres sont −<i>c</i>, 0 et +<i>c</i>.</span>
+    <span data-l="en">with <i>M</i> symmetric positive definite and <i>A</i><sub>1</sub>, <i>A</i><sub>2</sub> symmetric. It is the time Fourier transform of the hyperbolic system <i>M</i> ∂<sub><i>t</i></sub><i>u</i> + <i>A</i><sub>1</sub> ∂<sub>1</sub><i>u</i> + <i>A</i><sub>2</sub> ∂<sub>2</sub><i>u</i> = 0 (∂<sub><i>t</i></sub> becomes −iω). All the volume methods on this page discretise this first-order form. The flux in direction <b>n</b> is <i>A</i>(<b>n</b>) <i>u</i> = <i>n</i><sub>1</sub><i>A</i><sub>1</sub><i>u</i> + <i>n</i><sub>2</sub><i>A</i><sub>2</sub><i>u</i> = (<b>v</b>·<b>n</b>, <i>p</i> <b>n</b>); relative to <i>M</i>, its eigenvalues are −<i>c</i>, 0 and +<i>c</i>.</span>
+  </p>
+  <p>
+    <span data-l="fr">En éliminant <b>v</b>, on obtient pour la pression seule l'équation de Helmholtz à coefficient variable</span>
+    <span data-l="en">Eliminating <b>v</b> gives, for the pressure alone, the Helmholtz equation with a varying coefficient</span>
   </p>
   <p style="margin:.6em 0 .6em 1.5em;font-size:1.05em">Δ<i>p</i> + ω² (1 + 0,8 <i>x</i><sub>1</sub>) <i>p</i> = 0.</p>
   <p>
@@ -391,8 +405,8 @@
 
   <h3 id="methodes-dg"><span data-l="fr">Convergence du Galerkin discontinu à flux décentré pour le système acoustique du premier ordre</span><span data-l="en">Convergence of upwind discontinuous Galerkin for the first-order acoustic system</span></h3>
   <p>
-    <span data-l="fr">La méthode ne discrétise pas l'équation de Helmholtz mais le système hyperbolique du premier ordre en (<i>p</i>, <b>v</b>). On l'écrit, avec <i>u</i> = (<i>p</i>, <b>v</b>), sous la forme de Friedrichs</span>
-    <span data-l="en">The method does not discretise the Helmholtz equation but the first-order hyperbolic system in (<i>p</i>, <b>v</b>). With <i>u</i> = (<i>p</i>, <b>v</b>), it is written in Friedrichs form</span>
+    <span data-l="fr">La méthode ne discrétise pas l'équation de Helmholtz mais le système hyperbolique du premier ordre en (<i>p</i>, <b>v</b>), sous la forme de Friedrichs donnée plus haut</span>
+    <span data-l="en">The method does not discretise the Helmholtz equation but the first-order hyperbolic system in (<i>p</i>, <b>v</b>), in the Friedrichs form given above</span>
   </p>
   <p style="margin:.6em 0 .6em 1.5em;font-size:1.05em">−iω <i>M</i>(<b>x</b>) <i>u</i> + <i>A</i><sub>1</sub> ∂<sub>1</sub><i>u</i> + <i>A</i><sub>2</sub> ∂<sub>2</sub><i>u</i> = 0, &nbsp; <i>M</i> = diag(<i>c</i><sup>−2</sup>, 1, 1), &nbsp; <i>A</i>(<b>n</b>) <i>u</i> = <i>n</i><sub>1</sub><i>A</i><sub>1</sub><i>u</i> + <i>n</i><sub>2</sub><i>A</i><sub>2</sub><i>u</i> = (<b>v</b>·<b>n</b>, <i>p</i> <b>n</b>).</p>
   <p>
