@@ -680,8 +680,8 @@
   </p>
   <p style="margin:.6em 0 .6em 1.5em;font-size:1.05em"><i>p</i>(<b>x</b>) = Ai(α <i>x</i><sub>1</sub> + β) e<sup>i <i>k</i><sub>2</sub> <i>x</i><sub>2</sub></sup>, &nbsp; <b>v</b> = ∇<i>p</i> / (iω), &nbsp; α = −(0,8 ω²)<sup>1/3</sup> ≈ −2,339, &nbsp; β = −(ω² − <i>k</i><sub>2</sub>²)/α² ≈ −2,513, &nbsp; <i>k</i><sub>2</sub> = 1,5.</p>
   <p>
-    <span data-l="fr">Les données au bord ∂Ω sont tirées de cette solution exacte. L'erreur mesurée est l'erreur L² relative sur (<i>p</i>, <b>v</b>), ‖<i>u</i> − <i>u</i><sub>h</sub>‖ / ‖<i>u</i>‖, sur des maillages de triangles de pas <i>h</i>.</span>
-    <span data-l="en">The boundary data on ∂Ω are taken from this exact solution. The measured error is the relative L² error on (<i>p</i>, <b>v</b>), ‖<i>u</i> − <i>u</i><sub>h</sub>‖ / ‖<i>u</i>‖, on triangular meshes of size <i>h</i>.</span>
+    <span data-l="fr">Au bord ∂Ω, on impose l'onde entrante de la solution exacte (condition de type impédance) : <i>p</i> − <i>c</i> <b>v</b>·<b>n</b> = (<i>p</i> − <i>c</i> <b>v</b>·<b>n</b>)<sub>exacte</sub>, où <b>n</b> est la normale sortante. L'erreur mesurée est l'erreur L² relative sur (<i>p</i>, <b>v</b>), ‖<i>u</i> − <i>u</i><sub>h</sub>‖ / ‖<i>u</i>‖. Le maillage est une grille de carrés de côté <i>h</i>, chacun coupé en deux triangles.</span>
+    <span data-l="en">On ∂Ω, the incoming wave of the exact solution is imposed (impedance-type condition): <i>p</i> − <i>c</i> <b>v</b>·<b>n</b> = (<i>p</i> − <i>c</i> <b>v</b>·<b>n</b>)<sub>exact</sub>, where <b>n</b> is the outward normal. The measured error is the relative L² error on (<i>p</i>, <b>v</b>), ‖<i>u</i> − <i>u</i><sub>h</sub>‖ / ‖<i>u</i>‖. The mesh is a grid of squares of side <i>h</i>, each split into two triangles.</span>
   </p>
 
   <h3 id="methodes-quasi-trefftz"><span data-l="fr">Convergence de la méthode quasi-Trefftz à base polynomiale de Lise-Marie Imbert-Gérard</span><span data-l="en">Convergence of Lise-Marie Imbert-Gérard's polynomial quasi-Trefftz method</span></h3>
