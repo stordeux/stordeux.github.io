@@ -717,19 +717,57 @@
     </figure>
   </div>
 
-  <h3 id="methodes-comparaison"><span data-l="fr">Quasi-Trefftz et Galerkin discontinu : erreur contre nombre d'inconnues</span><span data-l="en">Quasi-Trefftz and discontinuous Galerkin: error versus number of unknowns</span></h3>
-  <div class="videos">
-    <figure class="video-card">
-      <img data-l="fr" src="img/methodes_comparaison_qt_dg_airy_fr.png" alt="Erreur en fonction du nombre d'inconnues, quasi-Trefftz contre Galerkin discontinu, p = 2, 4 et 6" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
-      <img data-l="en" src="img/methodes_comparaison_qt_dg_airy_en.png" alt="Error versus number of unknowns, quasi-Trefftz versus discontinuous Galerkin, p = 2, 4 and 6" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
-      <figcaption><span data-l="fr">À degré égal <i>p</i>, la base quasi-Trefftz compte 2<i>p</i> + 3 fonctions par triangle, contre 3(<i>p</i>+1)(<i>p</i>+2)/2 pour le Galerkin discontinu, mais son erreur à maillage égal est plus grande. Les deux effets se compensent à <i>p</i> = 4 ; à <i>p</i> = 6, le quasi-Trefftz demande 1,3 fois moins d'inconnues pour la même erreur (1,6 fois à <i>p</i> = 8), et il atteint le premier le palier de l'arrondi. Le nombre d'inconnues ne mesure pas à lui seul le coût du calcul.</span><span data-l="en">At equal degree <i>p</i>, the quasi-Trefftz basis has 2<i>p</i> + 3 functions per triangle, against 3(<i>p</i>+1)(<i>p</i>+2)/2 for discontinuous Galerkin, but its error on a given mesh is larger. Both effects balance at <i>p</i> = 4; at <i>p</i> = 6, quasi-Trefftz needs 1.3 times fewer unknowns for the same error (1.6 times at <i>p</i> = 8), and it reaches the round-off plateau first. The number of unknowns alone does not measure the computational cost.</span></figcaption>
-    </figure>
-  </div>
   <p><b><span data-l="fr">Références</span><span data-l="en">References</span></b></p>
   <ul class="plain">
     <li>J. S. Hesthaven, T. Warburton, <i>Nodal Discontinuous Galerkin Methods: Algorithms, Analysis, and Applications</i>, Texts in Applied Mathematics 54, Springer, 2008. <a href="https://doi.org/10.1007/978-0-387-72067-8" target="_blank" rel="noopener">doi</a></li>
     <li>B. Cockburn, C.-W. Shu, <i>Runge–Kutta discontinuous Galerkin methods for convection-dominated problems</i>, J. Sci. Comput. 16 (2001), 173–261. <a href="https://doi.org/10.1023/A:1012873910884" target="_blank" rel="noopener">doi</a></li>
   </ul>
+
+  <h3 id="methodes-sd"><span data-l="fr">Convergence de la méthode des différences spectrales en régime harmonique</span><span data-l="en">Convergence of the time-harmonic spectral difference method</span></h3>
+  <p>
+    <span data-l="fr">Polynômes de degré <i>p</i> en chaque variable sur des quadrangles, équations écrites en des points de Gauss, flux décentré entre éléments, sur le même problème d'Airy et avec la même condition au bord. Le maillage est la même grille <i>n</i> × <i>n</i> de carrés de côté <i>h</i>, sans les couper en triangles.</span>
+    <span data-l="en">Polynomials of degree <i>p</i> in each variable on quadrilaterals, equations enforced at Gauss points, upwind flux between elements, on the same Airy problem and with the same boundary condition. The mesh is the same <i>n</i> × <i>n</i> grid of squares of side <i>h</i>, without cutting them into triangles.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_sd_convergence_airy_fr.png" alt="Erreur L² relative des différences spectrales en fonction du pas du maillage, pour p = 1 à 8" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_sd_convergence_airy_en.png" alt="Relative L² error of spectral differences versus mesh size, for p = 1 to 8" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Erreur L² relative sur la pression et la vitesse en fonction du pas du maillage. L'erreur décroît comme h<sup>p+1</sup> : pentes mesurées 2,0 / 3,0 / 4,0 / 5,0 / 6,0 / 7,0 / 8,0 / 9,0 pour p = 1 à 8. Le palier de l'arrondi (0,9 à 5,4·10<sup>−14</sup>) est atteint pour p = 6 à 8. Pour p = 3 et 4, les courbes s'arrêtent à 2 millions d'inconnues, avant le plus petit pas h du quasi-Trefftz.</span><span data-l="en">Relative L² error on pressure and velocity versus mesh size. The error decreases as h<sup>p+1</sup>: measured slopes 2.0 / 3.0 / 4.0 / 5.0 / 6.0 / 7.0 / 8.0 / 9.0 for p = 1 to 8. The round-off plateau (0.9 to 5.4·10<sup>−14</sup>) is reached for p = 6 to 8. For p = 3 and 4, the curves stop at 2 million unknowns, before the smallest quasi-Trefftz mesh size h.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Références</span><span data-l="en">References</span></b></p>
+  <ul class="plain">
+    <li>D. A. Kopriva, J. H. Kolias, <i>A conservative staggered-grid Chebyshev multidomain method for compressible flows</i>, J. Comput. Phys. 125 (1996), 244–261. <a href="https://doi.org/10.1006/jcph.1996.0091" target="_blank" rel="noopener">doi</a></li>
+    <li>Y. Liu, M. Vinokur, Z. J. Wang, <i>Spectral difference method for unstructured grids I: basic formulation</i>, J. Comput. Phys. 216 (2006), 780–801. <a href="https://doi.org/10.1016/j.jcp.2006.01.024" target="_blank" rel="noopener">doi</a></li>
+    <li>A. Jameson, <i>A proof of the stability of the spectral difference method for all orders of accuracy</i>, J. Sci. Comput. 45 (2010), 348–358. <a href="https://doi.org/10.1007/s10915-009-9339-4" target="_blank" rel="noopener">doi</a></li>
+  </ul>
+
+  <h3 id="methodes-fr"><span data-l="fr">Convergence de la reconstruction de flux en régime harmonique</span><span data-l="en">Convergence of time-harmonic flux reconstruction</span></h3>
+  <p>
+    <span data-l="fr">Reconstruction de flux avec la fonction de correction g<sub>2</sub> de Huynh, de la famille à énergie stable de Vincent, Castonguay et Jameson, sur les mêmes quadrangles, le même problème d'Airy et la même condition au bord.</span>
+    <span data-l="en">Flux reconstruction with Huynh's g<sub>2</sub> correction function, from the energy-stable family of Vincent, Castonguay and Jameson, on the same quadrilaterals, the same Airy problem and the same boundary condition.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_fr_convergence_airy_fr.png" alt="Erreur L² relative de la reconstruction de flux en fonction du pas du maillage, pour p = 1 à 8" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_fr_convergence_airy_en.png" alt="Relative L² error of flux reconstruction versus mesh size, for p = 1 to 8" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">L'erreur décroît comme h<sup>p+1</sup> : pentes 2,0 / 3,0 / 4,0 / 5,0 / 6,0 / 7,0 / 8,0 / 9,0 pour p = 1 à 8. À maillage égal, elle vaut 1,1 à 1,6 fois celle des différences spectrales (p ≥ 2). Le palier de l'arrondi (1,3 à 2,0·10<sup>−14</sup>) est atteint pour p = 6 à 8.</span><span data-l="en">The error decreases as h<sup>p+1</sup>: slopes 2.0 / 3.0 / 4.0 / 5.0 / 6.0 / 7.0 / 8.0 / 9.0 for p = 1 to 8. On a given mesh it is 1.1 to 1.6 times that of spectral differences (p ≥ 2). The round-off plateau (1.3 to 2.0·10<sup>−14</sup>) is reached for p = 6 to 8.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Références</span><span data-l="en">References</span></b></p>
+  <ul class="plain">
+    <li>H. T. Huynh, <i>A flux reconstruction approach to high-order schemes including discontinuous Galerkin methods</i>, 18th AIAA Computational Fluid Dynamics Conference, 2007, AIAA 2007-4079. <a href="https://doi.org/10.2514/6.2007-4079" target="_blank" rel="noopener">doi</a></li>
+    <li>P. E. Vincent, P. Castonguay, A. Jameson, <i>A new class of high-order energy stable flux reconstruction schemes</i>, J. Sci. Comput. 47 (2011), 50–72. <a href="https://doi.org/10.1007/s10915-010-9420-z" target="_blank" rel="noopener">doi</a></li>
+  </ul>
+
+  <h3 id="methodes-comparaison"><span data-l="fr">Comparaison des quatre méthodes : erreur contre nombre d'inconnues</span><span data-l="en">Comparison of the four methods: error versus number of unknowns</span></h3>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_comparaison_airy_fr.png" alt="Erreur en fonction du nombre d'inconnues pour le quasi-Trefftz, le Galerkin discontinu, les différences spectrales et la reconstruction de flux, p = 2, 4 et 6" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_comparaison_airy_en.png" alt="Error versus number of unknowns for quasi-Trefftz, discontinuous Galerkin, spectral differences and flux reconstruction, p = 2, 4 and 6" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">À degré égal <i>p</i>, la base quasi-Trefftz compte 2<i>p</i> + 3 fonctions par triangle, contre 3(<i>p</i>+1)(<i>p</i>+2)/2 pour le Galerkin discontinu, mais son erreur à maillage égal est plus grande. Les deux effets se compensent à <i>p</i> = 4 ; à <i>p</i> = 6, le quasi-Trefftz demande 1,3 fois moins d'inconnues pour la même erreur (1,6 fois à <i>p</i> = 8), et il atteint le premier le palier de l'arrondi. Sur quadrangles, les différences spectrales et la reconstruction de flux se placent entre les deux : à <i>p</i> = 6, le quasi-Trefftz demande 1,1 fois moins d'inconnues que les différences spectrales et 1,15 fois moins que la reconstruction de flux. Le nombre d'inconnues ne mesure pas à lui seul le coût du calcul.</span><span data-l="en">At equal degree <i>p</i>, the quasi-Trefftz basis has 2<i>p</i> + 3 functions per triangle, against 3(<i>p</i>+1)(<i>p</i>+2)/2 for discontinuous Galerkin, but its error on a given mesh is larger. Both effects balance at <i>p</i> = 4; at <i>p</i> = 6, quasi-Trefftz needs 1.3 times fewer unknowns for the same error (1.6 times at <i>p</i> = 8), and it reaches the round-off plateau first. On quadrilaterals, spectral differences and flux reconstruction lie in between: at <i>p</i> = 6, quasi-Trefftz needs 1.1 times fewer unknowns than spectral differences and 1.15 times fewer than flux reconstruction. The number of unknowns alone does not measure the computational cost.</span></figcaption>
+    </figure>
+  </div>
 
   <h3 id="methodes-equations-integrales"><span data-l="fr">Convergence des équations intégrales : sphère et solution de Mie</span><span data-l="en">Convergence of integral equations: sphere and Mie solution</span></h3>
   <p>
