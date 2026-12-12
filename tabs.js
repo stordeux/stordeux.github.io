@@ -3,6 +3,27 @@
 (function () {
   var panels = document.querySelectorAll('[data-tab]');
   var links = document.querySelectorAll('.menu a');
+  // Onglets regroupés (2026-12-13) : l'onglet du menu couvre plusieurs sous-onglets, choisis par une rangée de pastilles
+  var GROUPS = {
+    recherche: [['publications', 'Publications', 'Publications'], ['exposes', 'Exposés', 'Talks'], ['encadrement', 'Encadrement', 'Students']],
+    calcul: [['methodes', 'Méthodes', 'Methods'], ['cas', 'Cas de calcul', 'Case studies'], ['codes', 'Codes', 'Codes']]
+  };
+  var groupOf = {};
+  Object.keys(GROUPS).forEach(function (g) {
+    GROUPS[g].forEach(function (s) {
+      groupOf[s[0]] = g;
+      var sec = document.querySelector('section[data-tab="' + s[0] + '"]');
+      if (!sec) return;
+      var bar = document.createElement('nav');
+      bar.className = 'subtabs';
+      bar.innerHTML = GROUPS[g].map(function (x) {
+        return '<a href="#' + x[0] + '"' + (x[0] === s[0] ? ' class="active" aria-current="page"' : '') +
+          '><span data-l="fr">' + x[1] + '</span><span data-l="en">' + x[2] + '</span></a>';
+      }).join('');
+      var h2 = sec.querySelector('h2');
+      if (h2) h2.insertAdjacentElement('afterend', bar); else sec.insertBefore(bar, sec.firstChild);
+    });
+  });
 
   function tabOf(hash) {
     var id = (hash || '').replace('#', '');
@@ -21,7 +42,7 @@
       } else { v.pause(); }
     });
     links.forEach(function (a) {
-      var on = a.getAttribute('href') === '#' + tab;
+      var on = a.getAttribute('href') === '#' + tab || (a.getAttribute('data-group') && a.getAttribute('data-group') === groupOf[tab]);
       a.classList.toggle('active', on);
       if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
