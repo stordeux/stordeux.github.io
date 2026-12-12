@@ -686,8 +686,8 @@
 
   <h3 id="methodes-quasi-trefftz"><span data-l="fr">Convergence de la méthode quasi-Trefftz à base polynomiale de Lise-Marie Imbert-Gérard</span><span data-l="en">Convergence of Lise-Marie Imbert-Gérard's polynomial quasi-Trefftz method</span></h3>
   <p>
-    <span data-l="fr">Les fonctions de base quasi-Trefftz polynomiales sont des polynômes de degré <i>p</i> qui résolvent localement, au sens de Taylor, les équations de l'acoustique en milieu variable. Cas test : le problème d'Airy ci-dessus.</span>
-    <span data-l="en">Polynomial quasi-Trefftz basis functions are polynomials of degree <i>p</i> that solve the acoustic equations in a varying medium locally, in the Taylor sense. Test case: the Airy problem above.</span>
+    <span data-l="fr">Les fonctions de base quasi-Trefftz polynomiales sont des polynômes vectoriels (<i>p</i>, <b>v</b>) de degré <i>p</i> qui résolvent localement, au sens de Taylor, le système de l'acoustique du premier ordre en milieu variable (2<i>p</i> + 3 fonctions par triangle). Elles sont utilisées dans la même formulation de Galerkin discontinu à flux décentré que celle décrite plus bas ; comme elles ne résolvent le système qu'approximativement, le terme de volume ne s'annule pas et il est conservé. Cas test : le problème d'Airy ci-dessus.</span>
+    <span data-l="en">Polynomial quasi-Trefftz basis functions are vector polynomials (<i>p</i>, <b>v</b>) of degree <i>p</i> that solve the first-order acoustic system in a varying medium locally, in the Taylor sense (2<i>p</i> + 3 functions per triangle). They are used in the same upwind discontinuous Galerkin formulation as the one described below; since they solve the system only approximately, the volume term does not vanish and is kept. Test case: the Airy problem above.</span>
   </p>
   <div class="videos">
     <figure class="video-card">
@@ -704,10 +704,25 @@
     <li>L.-M. Imbert-Gérard, B. Després, <i>A generalized plane-wave numerical method for smooth nonconstant coefficients</i>, IMA J. Numer. Anal. 34 (2014), 1072–1103. <a href="https://doi.org/10.1093/imanum/drt030" target="_blank" rel="noopener">doi</a></li>
   </ul>
 
-  <h3 id="methodes-dg"><span data-l="fr">Convergence de la méthode de Galerkin discontinu standard</span><span data-l="en">Convergence of the standard discontinuous Galerkin method</span></h3>
+  <h3 id="methodes-dg"><span data-l="fr">Convergence du Galerkin discontinu à flux décentré pour le système acoustique du premier ordre</span><span data-l="en">Convergence of upwind discontinuous Galerkin for the first-order acoustic system</span></h3>
   <p>
-    <span data-l="fr">Polynômes complets de degré <i>p</i> sur chaque triangle, flux décentré, sur le même problème d'Airy, les mêmes maillages et la même condition au bord.</span>
-    <span data-l="en">Complete polynomials of degree <i>p</i> on each triangle, upwind flux, on the same Airy problem, with the same meshes and the same boundary condition.</span>
+    <span data-l="fr">La méthode ne discrétise pas l'équation de Helmholtz mais le système hyperbolique du premier ordre en (<i>p</i>, <b>v</b>). On l'écrit, avec <i>u</i> = (<i>p</i>, <b>v</b>), sous la forme de Friedrichs</span>
+    <span data-l="en">The method does not discretise the Helmholtz equation but the first-order hyperbolic system in (<i>p</i>, <b>v</b>). With <i>u</i> = (<i>p</i>, <b>v</b>), it is written in Friedrichs form</span>
+  </p>
+  <p style="margin:.6em 0 .6em 1.5em;font-size:1.05em">−iω <i>M</i>(<b>x</b>) <i>u</i> + <i>A</i><sub>1</sub> ∂<sub>1</sub><i>u</i> + <i>A</i><sub>2</sub> ∂<sub>2</sub><i>u</i> = 0, &nbsp; <i>M</i> = diag(<i>c</i><sup>−2</sup>, 1, 1), &nbsp; <i>A</i>(<b>n</b>) <i>u</i> = <i>n</i><sub>1</sub><i>A</i><sub>1</sub><i>u</i> + <i>n</i><sub>2</sub><i>A</i><sub>2</sub><i>u</i> = (<b>v</b>·<b>n</b>, <i>p</i> <b>n</b>).</p>
+  <p>
+    <span data-l="fr">On cherche <i>u<sub>h</sub></i> dont la restriction à chaque triangle <i>K</i> est un polynôme complet de degré <i>p</i> (3(<i>p</i>+1)(<i>p</i>+2)/2 inconnues par triangle), sans continuité entre triangles, tel que pour tout <i>K</i> et toute fonction test <i>w</i> polynomiale de degré <i>p</i> sur <i>K</i> (forme forte) :</span>
+    <span data-l="en">We seek <i>u<sub>h</sub></i> whose restriction to each triangle <i>K</i> is a complete polynomial of degree <i>p</i> (3(<i>p</i>+1)(<i>p</i>+2)/2 unknowns per triangle), with no continuity between triangles, such that for every <i>K</i> and every test function <i>w</i> polynomial of degree <i>p</i> on <i>K</i> (strong form):</span>
+  </p>
+  <p style="margin:.6em 0 .6em 1.5em;font-size:1.05em">∫<sub><i>K</i></sub> (−iω <i>M u<sub>h</sub></i> + <i>A</i><sub>1</sub> ∂<sub>1</sub><i>u<sub>h</sub></i> + <i>A</i><sub>2</sub> ∂<sub>2</sub><i>u<sub>h</sub></i>) · <i>w̄</i> d<b>x</b> + ∫<sub>∂<i>K</i></sub> (<i>A</i>(<b>n</b>) <i>u</i>* − <i>A</i>(<b>n</b>) <i>u<sub>h</sub></i>) · <i>w̄</i> d<i>s</i> = 0,</p>
+  <p>
+    <span data-l="fr">où <b>n</b> est la normale sortante de <i>K</i>. Le flux <i>A</i>(<b>n</b>) <i>u</i>* = ((<b>v</b>·<b>n</b>)*, <i>p</i>* <b>n</b>) est le flux décentré (solveur de Riemann exact), calculé avec la trace intérieure (<i>p</i><sub>i</sub>, <b>v</b><sub>i</sub>) et la trace extérieure (<i>p</i><sub>e</sub>, <b>v</b><sub>e</sub>) prise sur le triangle voisin :</span>
+    <span data-l="en">where <b>n</b> is the outward normal of <i>K</i>. The flux <i>A</i>(<b>n</b>) <i>u</i>* = ((<b>v</b>·<b>n</b>)*, <i>p</i>* <b>n</b>) is the upwind flux (exact Riemann solver), computed from the interior trace (<i>p</i><sub>i</sub>, <b>v</b><sub>i</sub>) and the exterior trace (<i>p</i><sub>e</sub>, <b>v</b><sub>e</sub>) taken on the neighbouring triangle:</span>
+  </p>
+  <p style="margin:.6em 0 .6em 1.5em;font-size:1.05em"><i>p</i>* = ½ (<i>p</i><sub>i</sub> + <i>p</i><sub>e</sub>) + (<i>c</i>/2) (<b>v</b><sub>i</sub> − <b>v</b><sub>e</sub>)·<b>n</b>, &nbsp; (<b>v</b>·<b>n</b>)* = ½ (<b>v</b><sub>i</sub> + <b>v</b><sub>e</sub>)·<b>n</b> + (1/(2<i>c</i>)) (<i>p</i><sub>i</sub> − <i>p</i><sub>e</sub>).</p>
+  <p>
+    <span data-l="fr">De façon équivalente, <i>A</i>(<b>n</b>) <i>u</i>* − <i>A</i>(<b>n</b>) <i>u<sub>h</sub></i> = <i>A</i><sup>−</sup>(<b>n</b>) (<i>u</i><sub>e</sub> − <i>u</i><sub>i</sub>), où <i>A</i><sup>−</sup>(<b>n</b>) est la partie négative de <i>A</i>(<b>n</b>) relativement à <i>M</i> (valeurs propres −<i>c</i>, 0, +<i>c</i>). Sur le bord du carré, la trace extérieure est la solution exacte : seule la caractéristique entrante est imposée, ce qui donne la condition <i>p</i> − <i>c</i> <b>v</b>·<b>n</b> = (<i>p</i> − <i>c</i> <b>v</b>·<b>n</b>)<sub>exacte</sub>. La célérité <i>c</i> est évaluée aux points de quadrature ; le milieu étant continu, elle est la même des deux côtés d'une arête. Mêmes maillages que le quasi-Trefftz.</span>
+    <span data-l="en">Equivalently, <i>A</i>(<b>n</b>) <i>u</i>* − <i>A</i>(<b>n</b>) <i>u<sub>h</sub></i> = <i>A</i><sup>−</sup>(<b>n</b>) (<i>u</i><sub>e</sub> − <i>u</i><sub>i</sub>), where <i>A</i><sup>−</sup>(<b>n</b>) is the negative part of <i>A</i>(<b>n</b>) with respect to <i>M</i> (eigenvalues −<i>c</i>, 0, +<i>c</i>). On the boundary of the square, the exterior trace is the exact solution: only the incoming characteristic is imposed, which gives the condition <i>p</i> − <i>c</i> <b>v</b>·<b>n</b> = (<i>p</i> − <i>c</i> <b>v</b>·<b>n</b>)<sub>exact</sub>. The speed <i>c</i> is evaluated at quadrature points; since the medium is continuous, it is the same on both sides of an edge. Same meshes as quasi-Trefftz.</span>
   </p>
   <div class="videos">
     <figure class="video-card">
@@ -725,8 +740,8 @@
 
   <h3 id="methodes-sd"><span data-l="fr">Convergence de la méthode des différences spectrales en régime harmonique</span><span data-l="en">Convergence of the time-harmonic spectral difference method</span></h3>
   <p>
-    <span data-l="fr">Polynômes de degré <i>p</i> en chaque variable sur des quadrangles, équations écrites en des points de Gauss, flux décentré entre éléments, sur le même problème d'Airy et avec la même condition au bord. Le maillage est la même grille <i>n</i> × <i>n</i> de carrés de côté <i>h</i>, sans les couper en triangles.</span>
-    <span data-l="en">Polynomials of degree <i>p</i> in each variable on quadrilaterals, equations enforced at Gauss points, upwind flux between elements, on the same Airy problem and with the same boundary condition. The mesh is the same <i>n</i> × <i>n</i> grid of squares of side <i>h</i>, without cutting them into triangles.</span>
+    <span data-l="fr">Même système du premier ordre en (<i>p</i>, <b>v</b>) et même flux décentré que le Galerkin discontinu ci-dessus, mais avec des polynômes de degré <i>p</i> en chaque variable sur des quadrangles et des équations écrites en des points de Gauss, sur le même problème d'Airy et avec la même condition au bord. Le maillage est la même grille <i>n</i> × <i>n</i> de carrés de côté <i>h</i>, sans les couper en triangles.</span>
+    <span data-l="en">Same first-order system in (<i>p</i>, <b>v</b>) and same upwind flux as the discontinuous Galerkin method above, but with polynomials of degree <i>p</i> in each variable on quadrilaterals and equations enforced at Gauss points, on the same Airy problem and with the same boundary condition. The mesh is the same <i>n</i> × <i>n</i> grid of squares of side <i>h</i>, without cutting them into triangles.</span>
   </p>
   <div class="videos">
     <figure class="video-card">
