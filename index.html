@@ -704,6 +704,52 @@
     <li>L.-M. Imbert-Gérard, B. Després, <i>A generalized plane-wave numerical method for smooth nonconstant coefficients</i>, IMA J. Numer. Anal. 34 (2014), 1072–1103. <a href="https://doi.org/10.1093/imanum/drt030" target="_blank" rel="noopener">doi</a></li>
   </ul>
 
+  <h3 id="methodes-dg"><span data-l="fr">Convergence de la méthode de Galerkin discontinu standard</span><span data-l="en">Convergence of the standard discontinuous Galerkin method</span></h3>
+  <p>
+    <span data-l="fr">Polynômes complets de degré <i>p</i> sur chaque triangle, flux décentré, sur le même problème d'Airy, les mêmes maillages et la même condition au bord.</span>
+    <span data-l="en">Complete polynomials of degree <i>p</i> on each triangle, upwind flux, on the same Airy problem, with the same meshes and the same boundary condition.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_dg_convergence_airy_fr.png" alt="Erreur L² relative du Galerkin discontinu en fonction du pas du maillage, pour p = 1 à 8" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_dg_convergence_airy_en.png" alt="Relative L² error of discontinuous Galerkin versus mesh size, for p = 1 to 8" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Erreur L² relative sur la pression et la vitesse en fonction du pas du maillage. L'erreur décroît comme h<sup>p+1</sup> : pentes mesurées 2,0 / 3,0 / 4,0 / 5,0 / 6,0 / 7,0 / 8,0 / 9,0 pour p = 1 à 8. Le palier de l'arrondi (1,7·10<sup>−14</sup>) n'est atteint qu'à p = 8.</span><span data-l="en">Relative L² error on pressure and velocity versus mesh size. The error decreases as h<sup>p+1</sup>: measured slopes 2.0 / 3.0 / 4.0 / 5.0 / 6.0 / 7.0 / 8.0 / 9.0 for p = 1 to 8. The round-off plateau (1.7·10<sup>−14</sup>) is reached only at p = 8.</span></figcaption>
+    </figure>
+  </div>
+
+  <h3 id="methodes-comparaison"><span data-l="fr">Quasi-Trefftz et Galerkin discontinu : erreur contre nombre d'inconnues</span><span data-l="en">Quasi-Trefftz and discontinuous Galerkin: error versus number of unknowns</span></h3>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_comparaison_qt_dg_airy_fr.png" alt="Erreur en fonction du nombre d'inconnues, quasi-Trefftz contre Galerkin discontinu, p = 2, 4 et 6" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_comparaison_qt_dg_airy_en.png" alt="Error versus number of unknowns, quasi-Trefftz versus discontinuous Galerkin, p = 2, 4 and 6" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">À degré égal <i>p</i>, la base quasi-Trefftz compte 2<i>p</i> + 3 fonctions par triangle, contre 3(<i>p</i>+1)(<i>p</i>+2)/2 pour le Galerkin discontinu, mais son erreur à maillage égal est plus grande. Les deux effets se compensent à <i>p</i> = 4 ; à <i>p</i> = 6, le quasi-Trefftz demande 1,3 fois moins d'inconnues pour la même erreur (1,6 fois à <i>p</i> = 8), et il atteint le palier de l'arrondi. Le nombre d'inconnues ne mesure pas à lui seul le coût du calcul.</span><span data-l="en">At equal degree <i>p</i>, the quasi-Trefftz basis has 2<i>p</i> + 3 functions per triangle, against 3(<i>p</i>+1)(<i>p</i>+2)/2 for discontinuous Galerkin, but its error on a given mesh is larger. Both effects balance at <i>p</i> = 4; at <i>p</i> = 6, quasi-Trefftz needs 1.3 times fewer unknowns for the same error (1.6 times at <i>p</i> = 8), and it reaches the round-off plateau. The number of unknowns alone does not measure the computational cost.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Références</span><span data-l="en">References</span></b></p>
+  <ul class="plain">
+    <li>J. S. Hesthaven, T. Warburton, <i>Nodal Discontinuous Galerkin Methods: Algorithms, Analysis, and Applications</i>, Texts in Applied Mathematics 54, Springer, 2008. <a href="https://doi.org/10.1007/978-0-387-72067-8" target="_blank" rel="noopener">doi</a></li>
+    <li>B. Cockburn, C.-W. Shu, <i>Runge–Kutta discontinuous Galerkin methods for convection-dominated problems</i>, J. Sci. Comput. 16 (2001), 173–261. <a href="https://doi.org/10.1023/A:1012873910884" target="_blank" rel="noopener">doi</a></li>
+  </ul>
+
+  <h3 id="methodes-equations-integrales"><span data-l="fr">Convergence des équations intégrales : sphère et solution de Mie</span><span data-l="en">Convergence of integral equations: sphere and Mie solution</span></h3>
+  <p>
+    <span data-l="fr">Les équations intégrales demandent un milieu homogène par morceaux : elles ne s'appliquent pas au problème d'Airy. On les teste sur la diffraction électromagnétique (Maxwell 3D) d'une onde plane par une sphère de rayon 1, à <i>ka</i> = 4, dont la solution exacte est donnée par la série de Mie. Éléments de plus bas degré (fonctions de Rao–Wilton–Glisson sur des triangles plans), cinq maillages emboîtés.</span>
+    <span data-l="en">Integral equations require a piecewise-homogeneous medium: they do not apply to the Airy problem. They are tested on the electromagnetic scattering (3D Maxwell) of a plane wave by a sphere of radius 1, at <i>ka</i> = 4, whose exact solution is given by the Mie series. Lowest-order elements (Rao–Wilton–Glisson functions on flat triangles), five nested meshes.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_ei_sphere_mie_fr.png" alt="Erreur du champ lointain en fonction du pas du maillage, sphère métallique et diélectrique" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_ei_sphere_mie_en.png" alt="Far-field error versus mesh size, metallic and dielectric sphere" loading="lazy" width="1400" height="900" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Erreur L² relative du champ lointain (400 directions) en fonction du pas du maillage. Sphère métallique : équation du champ combiné (CFIE) et du champ électrique (EFIE) ; sphère diélectrique ε<sub>r</sub> = 2,25 : formulation PMCHWT. L'erreur décroît comme h² (pentes 2,01 / 2,01 / 1,98) ; 0,1 % d'erreur avec 31 000 inconnues (métal) ou 61 000 (diélectrique).</span><span data-l="en">Relative L² error of the far field (400 directions) versus mesh size. Metallic sphere: combined field (CFIE) and electric field (EFIE) integral equations; dielectric sphere ε<sub>r</sub> = 2.25: PMCHWT formulation. The error decreases as h² (slopes 2.01 / 2.01 / 1.98); 0.1% error with 31,000 unknowns (metal) or 61,000 (dielectric).</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Références</span><span data-l="en">References</span></b></p>
+  <ul class="plain">
+    <li>S. M. Rao, D. R. Wilton, A. W. Glisson, <i>Electromagnetic scattering by surfaces of arbitrary shape</i>, IEEE Trans. Antennas Propag. 30 (1982), 409–418. <a href="https://doi.org/10.1109/TAP.1982.1142818" target="_blank" rel="noopener">doi</a></li>
+    <li>G. Mie, <i>Beiträge zur Optik trüber Medien, speziell kolloidaler Metallösungen</i>, Ann. Phys. 330 (1908), 377–445. <a href="https://doi.org/10.1002/andp.19083300302" target="_blank" rel="noopener">doi</a></li>
+    <li>C. F. Bohren, D. R. Huffman, <i>Absorption and Scattering of Light by Small Particles</i>, Wiley, 1983. <a href="https://doi.org/10.1002/9783527618156" target="_blank" rel="noopener">doi</a></li>
+  </ul>
+
   <h3 id="methodes-validations"><span data-l="fr">Validations croisées sur les cas de calcul</span><span data-l="en">Cross-validation on the case studies</span></h3>
   <p>
     <span data-l="fr">Chaque cas de l'onglet « Cas » est calculé par au moins deux méthodes indépendantes, ou comparé à une solution exacte. Écarts constatés :</span>
