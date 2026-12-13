@@ -66,6 +66,16 @@ a:hover { text-decoration: underline; }
 .topbar-in { display: flex; align-items: center; gap: 1rem; height: 3.4rem; }
 .brand { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 1.1rem; color: #fff; white-space: nowrap; }
 .brand:hover { text-decoration: none; }
+.brand-logos { display: flex; align-items: center; gap: .35rem; }
+.brand-logos a { display: flex; align-items: center; height: 30px; padding: 0 6px; background: #fff; border-radius: 5px; opacity: .92; }
+.brand-logos a:hover { opacity: 1; text-decoration: none; }
+.brand-logos img { display: block; width: auto; }
+@media (max-width: 1150px) {
+  .brand-logos { gap: .25rem; }
+  .brand-logos a { height: 24px; padding: 0 4px; }
+  .brand-logos img { max-height: 16px; }
+}
+@media (max-width: 1099px) { .brand-logos { display: none; } }
 .menu { display: flex; flex-wrap: wrap; gap: .25rem; list-style: none; margin: 0 0 0 auto; padding: 0; }
 .menu::-webkit-scrollbar { display: none; }
 .menu a {
@@ -240,7 +250,7 @@ ol.pubs li {
   .hero-in { flex-direction: column; align-items: flex-start; gap: 1rem; }
   .photo { width: 130px; }
   h1 { font-size: 1.9rem; }
-  .brand { display: none; }
+  .brand, .brand-logos { display: none; }
   .topbar-in { height: auto; padding: .4rem 0; gap: .5rem; }
   .menu { margin-left: 0; flex: 1; justify-content: center; }
   .menu a { padding: .4rem .55rem; font-size: .88rem; }
