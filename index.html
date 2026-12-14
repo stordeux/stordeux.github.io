@@ -750,6 +750,19 @@
         </p>
       </div>
     </article>
+    <article class="real">
+      <a href="#bennu"><img src="img/realisations/bennu_champ.jpg" alt="Champ électrique autour d'une maquette métallique de l'astéroïde Bennu, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Ondes radar sur une maquette de l'astéroïde Bennu</span><span data-l="en">Radar waves on a model of asteroid Bennu</span></h4>
+        <p>
+          <span data-l="fr">Maquette métallique de 56 cm de l'astéroïde Bennu, éclairée par une onde de 2 GHz. Deux méthodes indépendantes, quasi-Trefftz et équations intégrales, concordent à 0,4 % près sur le champ et à 0,03 dB près sur la SER. Puis une maquette diélectrique, poreuse, avec ou sans noyau. Forme : NASA.</span>
+          <span data-l="en">A 56 cm metallic model of asteroid Bennu, illuminated by a 2 GHz wave. Two independent methods, quasi-Trefftz and integral equations, agree within 0.4% on the field and 0.03 dB on the radar cross-section. Then a porous dielectric model, with or without a core. Shape model: NASA.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#bennu"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
+        </p>
+      </div>
+    </article>
   </div>
 
   <h3 id="eolienne-film"><span data-l="fr">Éolienne avec sol : le champ et la SER selon l'angle des pales</span><span data-l="en">Wind turbine with ground: field and radar cross-section versus blade angle</span></h3>
@@ -1015,6 +1028,62 @@
   <ul>
     <li><span data-l="fr"><b>Film</b> (plateforme PlaFRIM) : quasi-Trefftz, 2,9 millions d'inconnues, 200 itérations, 22 min sur 16 cœurs.</span><span data-l="en"><b>Movie</b> (PlaFRIM platform): quasi-Trefftz, 2.9 million unknowns, 200 iterations, 22 min on 16 cores.</span></li>
     <li><span data-l="fr"><b>Validation</b> : équations intégrales, 36 002 inconnues, 42 min sur 32 cœurs ; écart de 0,6 % sur le champ et de 0,07 dB sur la SER acoustique.</span><span data-l="en"><b>Validation</b>: integral equations, 36,002 unknowns, 42 min on 32 cores; 0.6% deviation on the field and 0.07 dB on the acoustic cross-section.</span></li>
+  </ul>
+
+  <h3 id="bennu"><span data-l="fr">Astéroïde Bennu : le champ autour d'une maquette, métallique puis diélectrique</span><span data-l="en">Asteroid Bennu: the field around a model, metallic then dielectric</span></h3>
+  <div class="videos">
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/bennu_champ_poster.png" width="968" height="480" style="aspect-ratio: 968 / 480"><source src="videos/bennu_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Onde électromagnétique à 2 GHz (longueur d'onde 15 cm) autour d'une maquette métallique de l'astéroïde Bennu de 56 cm, sur un tour de phase. L'onde arrive par la gauche. À gauche, un plan qui passe par l'axe de rotation ; à droite, le plan équatorial. La coupe de l'objet est en gris foncé, le reste de sa silhouette en gris transparent. On voit les ondes stationnaires devant l'objet et l'ombre derrière.</span><span data-l="en">A 2 GHz electromagnetic wave (15 cm wavelength) around a 56 cm metallic model of asteroid Bennu, over one phase cycle. The wave comes from the left. Left: a plane through the rotation axis; right: the equatorial plane. The cut of the object is dark grey, the rest of its silhouette transparent grey. Standing waves in front of the object and the shadow behind it are visible.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/bennu_geometrie.jpg" alt="Forme de l'astéroïde Bennu, vue ombrée" loading="lazy" width="787" height="800" style="display:block;width:100%;max-width:520px;margin:0 auto;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">La forme de Bennu (49 152 triangles), modèle mis à disposition librement par la NASA : <a href="https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%20101955%20Bennu">NASA 3D Resources</a>.</span><span data-l="en">The shape of Bennu (49,152 triangles), a model freely provided by NASA: <a href="https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%20101955%20Bennu">NASA 3D Resources</a>.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Puissance de calcul</span><span data-l="en">Computing power</span></b></p>
+  <ul>
+    <li><span data-l="fr"><b>Film</b> (plateforme PlaFRIM) : quasi-Trefftz, 3,3 millions d'inconnues, 80 itérations, 10 min sur 16 cœurs.</span><span data-l="en"><b>Movie</b> (PlaFRIM platform): quasi-Trefftz, 3.3 million unknowns, 80 iterations, 10 min on 16 cores.</span></li>
+    <li><span data-l="fr"><b>Validation</b> : équations intégrales, 49 644 inconnues, 13 min sur 32 cœurs ; écart de 0,4 % sur le champ et de 0,03 dB sur la SER.</span><span data-l="en"><b>Validation</b>: integral equations, 49,644 unknowns, 13 min on 32 cores; 0.4% deviation on the field and 0.03 dB on the radar cross-section.</span></li>
+  </ul>
+
+  <h4 id="bennu-dielectrique"><span data-l="fr">Maquette diélectrique : que dit l'onde de la porosité et d'un noyau ?</span><span data-l="en">Dielectric model: what does the wave say about porosity and a core?</span></h4>
+  <p>
+    <span data-l="fr">Bennu est un tas de gravats poreux (porosité de 40 à 50 %, d'après la mission OSIRIS-REx), et son centre pourrait être moins dense que sa surface. La même maquette de 56 cm est ici remplie d'un matériau diélectrique à pertes, à 1,98 GHz. Quatre porosités du régolithe sont comparées (permittivité ε′ de 2,99 à 1,73 pour une porosité de 40 à 70 %), puis deux maquettes à noyau, dense ou peu dense, occupant 22 % du volume. L'onde traverse l'objet et se concentre près de sa face arrière : la maquette agit comme une lentille.</span>
+    <span data-l="en">Bennu is a porous rubble pile (40 to 50% porosity, according to the OSIRIS-REx mission), and its centre may be less dense than its surface. The same 56 cm model is here filled with a lossy dielectric material, at 1.98 GHz. Four regolith porosities are compared (permittivity ε′ from 2.99 to 1.73 for porosity from 40 to 70%), then two models with a dense or a light core taking up 22% of the volume. The wave crosses the object and focuses near its back face: the model acts as a lens.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/bennu_diel_p1_champ_poster.png" width="968" height="480" style="aspect-ratio: 968 / 480"><source src="videos/bennu_diel_p1_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Champ électrique total, intérieur compris, pour une maquette homogène de porosité 40 % (ε′ = 2,99), sur un tour de phase. L'onde arrive par la gauche. À gauche, un plan qui passe par l'axe de rotation ; à droite, le plan équatorial. Le point de focalisation, à environ 6 cm de la face arrière, est saturé.</span><span data-l="en">Total electric field, inside included, for a homogeneous model with 40% porosity (ε′ = 2.99), over one phase cycle. The wave comes from the left. Left: a plane through the rotation axis; right: the equatorial plane. The focal spot, about 6 cm from the back face, is saturated.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/bennu_diel_nd_champ_poster.png" width="968" height="480" style="aspect-ratio: 968 / 480"><source src="videos/bennu_diel_nd_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Même vue avec un noyau dense (ε′ = 2,99, contour en gris clair) dans une coquille de porosité 57,5 % (ε′ = 2,17, la densité moyenne de Bennu). Le noyau déplace et resserre les fronts d'onde à l'intérieur.</span><span data-l="en">Same view with a dense core (ε′ = 2.99, light grey outline) inside a shell of 57.5% porosity (ε′ = 2.17, the mean density of Bennu). The core shifts and tightens the wavefronts inside.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/bennu_ser_porosites_fr.png" alt="SER bistatique de la maquette diélectrique de Bennu pour quatre porosités" loading="lazy" width="1400" height="1050" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff"><img data-l="en" src="img/realisations/bennu_ser_porosites_en.png" alt="SER bistatique de la maquette diélectrique de Bennu pour quatre porosités" loading="lazy" width="1400" height="1050" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">SER bistatique dans le plan équatorial pour les quatre porosités, dans les deux polarisations (0° = vers l'avant, 180° = retour vers l'émetteur).</span><span data-l="en">Bistatic radar cross-section in the equatorial plane for the four porosities, in both polarisations (0° = forward, 180° = back to the transmitter).</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/bennu_ser_noyau_fr.png" alt="SER bistatique de la maquette diélectrique de Bennu, homogène ou à noyau" loading="lazy" width="1400" height="1050" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff"><img data-l="en" src="img/realisations/bennu_ser_noyau_en.png" alt="SER bistatique de la maquette diélectrique de Bennu, homogène ou à noyau" loading="lazy" width="1400" height="1050" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Même SER pour la maquette homogène et les deux maquettes à noyau : le noyau change la SER de plusieurs dB selon la direction.</span><span data-l="en">Same radar cross-section for the homogeneous model and the two models with a core: the core changes the cross-section by several dB depending on the direction.</span></figcaption>
+    </figure>
+  </div>
+  <figure class="video-card" style="margin-top:1rem">
+    <img data-l="fr" src="img/realisations/bennu_efficacites_fr.png" alt="Efficacités d'extinction, de diffusion et d'absorption contre la permittivité" loading="lazy" width="1680" height="588" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff"><img data-l="en" src="img/realisations/bennu_efficacites_en.png" alt="Efficacités d'extinction, de diffusion et d'absorption contre la permittivité" loading="lazy" width="1680" height="588" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+    <figcaption><span data-l="fr">Efficacités d'extinction, de diffusion et d'absorption (section efficace divisée par celle de la sphère de même volume). L'extinction ne varie pas de façon monotone avec la permittivité : l'onde qui traverse l'objet interfère avec celle qui le contourne. L'absorption croît avec ε′ ; 81 à 87 % de l'énergie interceptée est diffusée. Le noyau abaisse l'extinction de 24 % (dense) à 35 % (peu dense).</span><span data-l="en">Extinction, scattering and absorption efficiencies (cross-section divided by that of the sphere of equal volume). Extinction does not vary monotonically with permittivity: the wave crossing the object interferes with the wave going around it. Absorption grows with ε′; 81 to 87% of the intercepted energy is scattered. The core lowers extinction by 24% (dense) to 35% (light).</span></figcaption>
+  </figure>
+  <p>
+    <span data-l="fr">En faisant tourner la maquette sur elle-même (360 aspects), le rapport de polarisation circulaire moyen vaut 0,21 pour la porosité de 57,5 %, du même ordre que celui mesuré par radar sur Bennu (0,18 à 0,19). Ce n'est pas une validation : la maquette est lisse, alors que ce rapport mesuré dépend surtout de la rugosité de la surface à l'échelle de la longueur d'onde.</span>
+    <span data-l="en">Rotating the model about its axis (360 aspects), the mean circular polarisation ratio is 0.21 for the 57.5% porosity, of the same order as the one measured by radar on Bennu (0.18 to 0.19). This is not a validation: the model is smooth, whereas the measured ratio depends mostly on surface roughness at the wavelength scale.</span>
+  </p>
+  <p><b><span data-l="fr">Puissance de calcul et validation</span><span data-l="en">Computing power and validation</span></b></p>
+  <ul>
+    <li><span data-l="fr"><b>Premier calcul</b> (plateforme PlaFRIM) : 16 calculs de 8 à 14,5 millions d'inconnues, 0,5 à 1,3 h chacun sur 32 cœurs.</span><span data-l="en"><b>First computation</b> (PlaFRIM platform): 16 runs of 8 to 14.5 million unknowns, 0.5 to 1.3 h each on 32 cores.</span></li>
+    <li><span data-l="fr"><b>Second calcul indépendant</b> : autre méthode, autre discrétisation. Les deux concordent à mieux que 0,1 dB sur la SER et à 0,4 % sur l'extinction, pour les six maquettes.</span><span data-l="en"><b>Independent second computation</b>: another method, another discretisation. The two agree within 0.1 dB on the radar cross-section and 0.4% on extinction, for all six models.</span></li>
+    <li><span data-l="fr"><b>Sphères de même volume</b> contre la solution exacte, pour les deux calculs : SER à 0,02-0,04 dB près.</span><span data-l="en"><b>Spheres of equal volume</b> against the exact solution, for both computations: radar cross-section within 0.02-0.04 dB.</span></li>
+    <li><span data-l="fr">En tout, environ 1 330 heures·cœurs.</span><span data-l="en">About 1,330 core-hours in total.</span></li>
   </ul>
 
   <h3><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h3>
