@@ -557,6 +557,46 @@
     </figure>
   </div>
 
+  <h3 id="methodes-sphere-geante"><span data-l="fr">Sphère géante : 7,9 millions d'inconnues contre la solution exacte</span><span data-l="en">Giant sphere: 7.9 million unknowns against the exact solution</span></h3>
+  <p>
+    <span data-l="fr">Une sphère métallique de 81,5 longueurs d'onde de diamètre (256 longueurs d'onde de tour), éclairée par une onde plane : 7 864 320 inconnues, résolues en 25 minutes sur un seul nœud de calcul (124 cœurs, 494 Go de mémoire).</span>
+    <span data-l="en">A metal sphere 81.5 wavelengths across (256 wavelengths around), lit by a plane wave: 7,864,320 unknowns, solved in 25 minutes on a single compute node (124 cores, 494 GB of memory).</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_sphere_geante_fr.jpg" alt="SER bistatique de la sphère géante, calcul et solution exacte" loading="lazy" width="1400" height="840" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_sphere_geante_en.jpg" alt="Bistatic RCS of the giant sphere, computation and exact solution" loading="lazy" width="1400" height="840" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">En haut, la SER bistatique selon l'angle de diffusion : calcul (points bleus) et solution exacte dans les mêmes directions (cercles orange) ; en gris, la solution exacte dans les deux plans principaux, pour le contexte. En bas, l'écart direction par direction. Sur 72 directions réparties sur toute la sphère, le calcul retrouve la solution exacte à 0,0014 dB près (écart relatif du champ lointain 4,1·10<sup>−4</sup>).</span><span data-l="en">Top: bistatic RCS versus scattering angle: computation (blue dots) and exact solution in the same directions (orange circles); in grey, the exact solution in the two principal planes, for context. Bottom: the difference direction by direction. Over 72 directions spread over the whole sphere, the computation matches the exact solution within 0.0014 dB (relative far-field difference 4.1·10<sup>−4</sup>).</span></figcaption>
+    </figure>
+  </div>
+
+  <p>
+    <span data-l="fr">Les courants induits sur la sphère et le champ près du bord d'ombre, là où l'onde frôle la sphère. Le champ n'est tracé que dans une fenêtre de 7 × 21 longueurs d'onde : le plan entier coûterait plus de 1 000 heures·cœurs.</span>
+    <span data-l="en">The currents induced on the sphere and the field near the shadow boundary, where the wave grazes the sphere. The field is plotted only in a 7 × 21 wavelength window: the whole plane would cost more than 1,000 core-hours.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/sphere_geante_champ_poster.jpg" width="1400" height="490" style="aspect-ratio: 1400 / 490"><source src="videos/sphere_geante_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Le champ électrique près du bord d'ombre, sur un tour de phase ; l'onde arrive par la gauche. La sphère est en gris foncé ; la bande gris clair, d'une demi-longueur d'onde le long de la surface, n'est pas tracée.</span><span data-l="en">The electric field near the shadow boundary, over one phase cycle; the wave comes from the left. The sphere is dark grey; the light grey band, half a wavelength along the surface, is not plotted.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_sphere_geante_courants_sphere_fr.jpg" alt="Amplitude des courants de surface sur la sphère géante" loading="lazy" width="1400" height="1120" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_sphere_geante_courants_sphere_en.jpg" alt="Surface current amplitude on the giant sphere" loading="lazy" width="1400" height="1120" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">L'amplitude des courants de surface (5,2 millions de triangles) : côté éclairé, frontière d'ombre (pointillé blanc) et ombre.</span><span data-l="en">Surface current amplitude (5.2 million triangles): lit side, shadow boundary (white dotted line) and shadow.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_sphere_geante_courants_coupe_fr.jpg" alt="Amplitude des courants le long d'un méridien, calcul et solution exacte" loading="lazy" width="1400" height="640" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_sphere_geante_courants_coupe_en.jpg" alt="Current amplitude along a meridian, computation and exact solution" loading="lazy" width="1400" height="640" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Le long d'un méridien, l'amplitude des courants calculée (un point par triangle) est à 0,3 % de la solution exacte.</span><span data-l="en">Along a meridian, the computed current amplitude (one point per triangle) is within 0.3% of the exact solution.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/methodes_sphere_geante_champ_comparaison_fr.jpg" alt="Champ calculé, champ exact et écart près du bord d'ombre" loading="lazy" width="1400" height="1540" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/methodes_sphere_geante_champ_comparaison_en.jpg" alt="Computed field, exact field and difference near the shadow boundary" loading="lazy" width="1400" height="1540" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Champ calculé, champ exact et écart (échelle logarithmique) dans la fenêtre : le calcul retrouve la solution exacte à 1,1·10<sup>−4</sup> près (norme L² relative), écart maximal 2,4·10<sup>−4</sup> pour une onde incidente d'amplitude 1.</span><span data-l="en">Computed field, exact field and difference (log scale) in the window: the computation matches the exact solution within 1.1·10<sup>−4</sup> (relative L² norm), maximum difference 2.4·10<sup>−4</sup> for a unit incident wave.</span></figcaption>
+    </figure>
+  </div>
+  <p><span data-l="fr">Champs : 61 heures·cœurs de plus (plateforme PlaFRIM), assemblage et résolution compris.</span><span data-l="en">Fields: 61 more core-hours (PlaFRIM platform), assembly and solve included.</span></p>
+
   <h3 id="methodes-validations"><span data-l="fr">Validations croisées sur les cas de calcul</span><span data-l="en">Cross-validation on the case studies</span></h3>
   <p>
     <span data-l="fr">Chaque cas de l'onglet « Cas » est calculé par au moins deux méthodes indépendantes, ou comparé à une solution exacte. Écarts constatés :</span>
