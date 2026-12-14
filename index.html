@@ -842,6 +842,30 @@
     <li><span data-l="fr"><b>Limites</b> : sol plan, homogène et infini, sans rugosité ni vagues.</span><span data-l="en"><b>Limitations</b>: flat, homogeneous, infinite ground, without roughness or waves.</span></li>
   </ul>
 
+  <h3 id="antenne-sol"><span data-l="fr">Antenne verticale en réception sur la mer, une terre humide ou une terre sèche</span><span data-l="en">Vertical antenna receiving over the sea, wet ground or dry ground</span></h3>
+  <p>
+    <span data-l="fr">La même antenne verticale (mât métallique d'un quart d'onde, 7,5 m à 10 MHz, sur un disque métallique de 9,5 m posé au sol, alimentée au pied) reçoit le mieux, au-dessus de la mer, une onde qui arrive presque rasante, à 10° d'élévation. Sur une terre humide ou sèche, la meilleure réception remonte vers 25°, et une onde venue de 5° perd 5 à 6,5 dB, contre 0,2 dB sur la mer.</span>
+    <span data-l="en">The same vertical antenna (quarter-wave metal mast, 7.5 m at 10 MHz, on a 9.5 m metal disc lying on the ground, fed at its base) best receives, over the sea, a wave arriving almost grazing, at 10° elevation. Over wet or dry ground the best reception moves up to about 25°, and a wave arriving at 5° loses 5 to 6.5 dB, versus 0.2 dB over the sea.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/antenne_sol_schema_antenne_fr.png" alt="Schéma de l'antenne verticale sur son disque posé au sol" loading="lazy" width="1400" height="800" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/antenne_sol_schema_antenne_en.png" alt="Sketch of the vertical antenna on its disc lying on the ground" loading="lazy" width="1400" height="800" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">L'antenne : un mât d'un quart d'onde sur un disque métallique posé au sol, alimenté par une fente à son pied. Les sols sont ceux des tables de l'UIT à 10 MHz.</span><span data-l="en">The antenna: a quarter-wave mast on a metal disc lying on the ground, fed through a slot at its base. The grounds are those of the ITU tables at 10 MHz.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/antenne_sol_diagramme_reception_fr.png" alt="Signal reçu par l'antenne selon l'élévation de l'onde, sur trois sols" loading="lazy" width="1400" height="800" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/antenne_sol_diagramme_reception_en.png" alt="Signal received by the antenna versus wave elevation, over three grounds" loading="lazy" width="1400" height="800" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Signal reçu au pied du mât selon l'élévation de l'onde qui arrive (polarisation verticale), sur les trois sols et sur un sol idéal (gris) ; l'antenne étant de révolution, la direction horizontale de l'onde ne change rien. Points : réception calculée ; trait fin : diagramme d'émission. Seule l'onde d'espace est prise en compte, sans l'onde de surface ; chaque courbe est ramenée à son propre maximum, donc les pertes dans le sol n'y apparaissent pas.</span><span data-l="en">Signal received at the foot of the mast versus the elevation of the incoming wave (vertical polarisation), over the three grounds and over an ideal ground (grey); the antenna being axisymmetric, the horizontal direction of the wave does not matter. Dots: computed reception; thin line: transmit pattern. Only the space wave is taken into account, not the surface wave; each curve is normalised to its own maximum, so ground losses do not show.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Validation</span><span data-l="en">Validation</span></b></p>
+  <ul>
+    <li><span data-l="fr">Une petite sphère métallique au-dessus des trois sols retrouve la référence analytique (onde directe et onde réfléchie) à 0,04 dB près.</span><span data-l="en">A small metal sphere above the three grounds matches the analytical reference (direct and reflected wave) within 0.04 dB.</span></li>
+    <li><span data-l="fr">La réception calculée, 25 élévations par sol, reproduit le diagramme d'émission à moins de 0,001 dB près, comme le veut la réciprocité.</span><span data-l="en">The computed reception, 25 elevations per ground, reproduces the transmit pattern within 0.001 dB, as reciprocity requires.</span></li>
+    <li><span data-l="fr">Le diagramme de l'antenne est convergé à mieux que 0,03 dB, et un second calcul indépendant le reproduit à 0,02 dB près pour la mer et la terre sèche. En tout, environ 90 heures·cœurs (plateforme PlaFRIM).</span><span data-l="en">The antenna pattern is converged to better than 0.03 dB, and an independent second computation reproduces it within 0.02 dB for the sea and dry ground. About 90 core-hours in total (PlaFRIM platform).</span></li>
+  </ul>
+
   <h3 id="drone-images"><span data-l="fr">Drone : le champ diffracté et les courants de surface</span><span data-l="en">Drone: scattered field and surface currents</span></h3>
   <p>
     <span data-l="fr">Drone hexacoptère d'un mètre d'envergure, seul dans l'espace libre, éclairé de face par une onde de 300 MHz (λ = 1 m), polarisation TE. Géométrie : CAO Rivtech.</span>
