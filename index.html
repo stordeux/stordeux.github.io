@@ -878,6 +878,27 @@
     <li><span data-l="fr"><b>Validation</b> : trois méthodes, dont le quasi-Trefftz, concordent à 0,02 dB près sur la SER.</span><span data-l="en"><b>Validation</b>: three methods, including quasi-Trefftz, agree to within 0.02 dB on the radar cross-section.</span></li>
   </ul>
 
+  <h3 id="drone-hautes-frequences"><span data-l="fr">Le même drone de 1 à 8 GHz</span><span data-l="en">The same drone from 1 to 8 GHz</span></h3>
+  <p>
+    <span data-l="fr">Le drone ci-dessus (0,93 × 1,06 × 0,42 m), regardé de 1 à 8 GHz, soit de 3,6 à 29 longueurs d'onde. Plus la fréquence monte, plus sa signature radar se découpe en lobes fins (environ 4° à 4 GHz) ; à 8 GHz, le calcul compte 457 221 inconnues.</span>
+    <span data-l="en">The drone above (0.93 × 1.06 × 0.42 m), seen from 1 to 8 GHz, i.e. from 3.6 to 29 wavelengths. The higher the frequency, the more its radar signature breaks into narrow lobes (about 4° at 4 GHz); at 8 GHz the computation has 457,221 unknowns.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/drone_hf_mono_fr.png" alt="SER monostatique du drone à 1, 2 et 4 GHz" loading="lazy" width="1400" height="1080" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/drone_hf_mono_en.png" alt="Monostatic RCS of the drone at 1, 2 and 4 GHz" loading="lazy" width="1400" height="1080" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">SER monostatique dans le plan horizontal, du radar de face (0°) au radar à l'arrière (180°), à 1, 2 et 4 GHz, polarisations verticale et horizontale.</span><span data-l="en">Monostatic RCS in the horizontal plane, from the radar in front (0°) to the radar behind (180°), at 1, 2 and 4 GHz, vertical and horizontal polarisations.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/drone_hf_bi8_fr.png" alt="SER bistatique du drone à 8 GHz, deux maillages" loading="lazy" width="1400" height="860" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/drone_hf_bi8_en.png" alt="Bistatic RCS of the drone at 8 GHz, two meshes" loading="lazy" width="1400" height="860" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">SER bistatique à 8 GHz dans le plan horizontal, onde arrivant de face ; deux maillages superposés (457 221 et 334 611 inconnues).</span><span data-l="en">Bistatic RCS at 8 GHz in the horizontal plane, wave arriving head-on; two meshes superimposed (457,221 and 334,611 unknowns).</span></figcaption>
+    </figure>
+  </div>
+  <ul>
+    <li><span data-l="fr"><b>Validation</b> : chaque résultat est refait sur un second maillage (écart d'au plus 0,14 dB, 95<sup>e</sup> centile) et comparé, à 1, 2 et 4 GHz, à un calcul par une seconde formulation (SER monostatique à 0,12 dB près, 95<sup>e</sup> centile). Les courbes comptent un calcul tous les 2° à 1 GHz, tous les 1° à 2 GHz et tous les 0,5° à 4 GHz, au moins 8 points par lobe. Au-delà de 300 MHz, il n'y a pas de second calcul indépendant.</span><span data-l="en"><b>Validation</b>: every result is repeated on a second mesh (difference at most 0.14 dB, 95th percentile) and compared, at 1, 2 and 4 GHz, with a computation using a second formulation (monostatic RCS within 0.12 dB, 95th percentile). The curves have one computation every 2° at 1 GHz, every 1° at 2 GHz and every 0.5° at 4 GHz, at least 8 points per lobe. Above 300 MHz there is no second, independent computation.</span></li>
+  </ul>
+
   <h3 id="antennes"><span data-l="fr">Antennes : cornets en bande X et lentille de Luneburg</span><span data-l="en">Antennas: X-band horns and Luneburg lens</span></h3>
   <div class="videos">
     <figure class="video-card">
