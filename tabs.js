@@ -47,7 +47,14 @@
       if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     var target = location.hash && document.getElementById(location.hash.slice(1));
-    if (target && target.getAttribute('data-tab') !== tab) target.scrollIntoView();
+    // Sous-pages de l'onglet Cas (2026-12-14) : #cas montre les cartes, #cas-bennu (ou une ancre dedans) un seul cas
+    var sous = target && target.closest('.souspage');
+    document.querySelectorAll('.souspage').forEach(function (p) { p.hidden = p !== sous; });
+    document.querySelectorAll('section[data-tab="cas"] .realisations, section[data-tab="cas"] .cas-intro').forEach(function (g) { g.hidden = !!sous; });
+    document.querySelectorAll('.souspage video').forEach(function (v) {
+      if (v.closest('.souspage') === sous) { var q = v.play(); if (q && q.catch) q.catch(function () {}); } else v.pause();
+    });
+    if (target && target !== sous && target.getAttribute('data-tab') !== tab) target.scrollIntoView();
     else window.scrollTo(0, 0);
   }
 

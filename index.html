@@ -622,6 +622,7 @@
 <!-- ============ CAS ============ -->
 <section id="cas" data-tab="cas">
   <h2><span data-l="fr">Cas de calcul</span><span data-l="en">Case studies</span></h2>
+  <p class="cas-intro"><span data-l="fr">Cliquez sur un cas pour l'ouvrir.</span><span data-l="en">Click on a case to open it.</span></p>
   <div class="realisations">
     <article class="real">
       <img src="img/realisations/gotem3_fregate.jpg" alt="Champ électromagnétique diffracté par une frégate" loading="lazy" width="517" height="255">
@@ -668,7 +669,7 @@
       </div>
     </article>
     <article class="real">
-      <a href="#eolienne-film"><img src="img/realisations/eolienne_cao_aviato.jpg" alt="Éolienne tripale dessinée dans la CAO Aviato de Rivtech, et son maillage de surface" loading="lazy" width="1400" height="800"></a>
+      <a href="#cas-eolienne"><img src="img/realisations/eolienne_cao_aviato.jpg" alt="Éolienne tripale dessinée dans la CAO Aviato de Rivtech, et son maillage de surface" loading="lazy" width="1400" height="800"></a>
       <div class="real-body">
         <h4><span data-l="fr">Surface équivalente radar d'une éolienne</span><span data-l="en">Radar cross-section of a wind turbine</span></h4>
         <p>
@@ -676,12 +677,25 @@
           <span data-l="en">A conducting three-blade 2–3 MW wind turbine (80 m hub, 90 m rotor) illuminated by a 1.9 MHz radar wave (λ = 157 m) coming down at 10°, without and with ground. The geometry was built with Rivtech's Aviato CAD. Two independent methods, quasi-Trefftz and integral equations, give the same radar cross-section to within a few tenths of a dB.</span>
         </p>
         <p class="pub-links">
-          <a href="#eolienne-film"><span data-l="fr">Films : le champ et la SER avec sol</span><span data-l="en">Movies: field and RCS with ground</span></a>
+          <a href="#cas-eolienne"><span data-l="fr">Films : le champ et la SER avec sol</span><span data-l="en">Movies: field and RCS with ground</span></a>
         </p>
       </div>
     </article>
     <article class="real">
-      <a href="#drone-images"><img src="img/realisations/drone_maillages.jpg" alt="Drone hexacoptère dessiné dans la CAO Rivtech : maillage de surface et maillage volumique autour du drone" loading="lazy" width="1400" height="512"></a>
+      <a href="#cas-sol"><img data-l="fr" src="img/realisations/sphere_sol_hemisphere_fr.png" alt="SER d'une sphère au-dessus d'un sol réel" loading="lazy"><img data-l="en" src="img/realisations/sphere_sol_hemisphere_en.png" alt="SER d'une sphère au-dessus d'un sol réel" loading="lazy"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Au-dessus de la mer ou de la terre</span><span data-l="en">Above the sea or the ground</span></h4>
+        <p>
+          <span data-l="fr">Une sphère métallique et une antenne verticale au-dessus de la mer, d'une terre humide ou d'une terre sèche : ce que change un sol réel par rapport à un sol idéal.</span>
+          <span data-l="en">A metallic sphere and a vertical antenna above the sea, wet ground or dry ground: what a real ground changes compared with an ideal one.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#cas-sol"><span data-l="fr">Sphère et antenne</span><span data-l="en">Sphere and antenna</span></a>
+        </p>
+      </div>
+    </article>
+    <article class="real">
+      <a href="#cas-drone"><img src="img/realisations/drone_maillages.jpg" alt="Drone hexacoptère dessiné dans la CAO Rivtech : maillage de surface et maillage volumique autour du drone" loading="lazy" width="1400" height="512"></a>
       <div class="real-body">
         <h4><span data-l="fr">Onde radio diffractée par un drone</span><span data-l="en">Radio wave scattered by a drone</span></h4>
         <p>
@@ -689,12 +703,12 @@
           <span data-l="en">A conducting one-metre hexacopter drone illuminated by a 300 MHz wave (λ = 1 m). Geometry: Rivtech CAD. Three methods, including quasi-Trefftz and integral equations, give the same radar cross-section to within 0.02 dB.</span>
         </p>
         <p class="pub-links">
-          <a href="#drone-images"><span data-l="fr">Film et images : champ, courants, maillages</span><span data-l="en">Movie and images: field, currents, meshes</span></a>
+          <a href="#cas-drone"><span data-l="fr">Film et images : champ, courants, maillages</span><span data-l="en">Movie and images: field, currents, meshes</span></a>
         </p>
       </div>
     </article>
     <article class="real">
-      <a href="#antennes"><img src="img/realisations/antenne_luneburg_geometrie.jpg" alt="Coupe de la lentille de Luneburg à dix coquilles, avec des rayons" loading="lazy" width="1400" height="640"></a>
+      <a href="#cas-antennes"><img src="img/realisations/antenne_luneburg_geometrie.jpg" alt="Coupe de la lentille de Luneburg à dix coquilles, avec des rayons" loading="lazy" width="1400" height="640"></a>
       <div class="real-body">
         <h4><span data-l="fr">Antennes : cornets et lentille de Luneburg</span><span data-l="en">Antennas: horns and Luneburg lens</span></h4>
         <p>
@@ -702,12 +716,25 @@
           <span data-l="en">X-band pyramidal horns (10 GHz), from 12 to 20 dBi, and a 9 cm Luneburg lens. For the large horn, two independent methods, quasi-Trefftz and integral equations, give the same pattern within 0.02 dB; for the lens, the computation matches the exact solution within 0.04 dB.</span>
         </p>
         <p class="pub-links">
-          <a href="#antennes"><span data-l="fr">Géométries et diagrammes</span><span data-l="en">Geometries and patterns</span></a>
+          <a href="#cas-antennes"><span data-l="fr">Géométries et diagrammes</span><span data-l="en">Geometries and patterns</span></a>
         </p>
       </div>
     </article>
     <article class="real">
-      <a href="#avion-ser"><img src="img/realisations/avion_maillage.jpg" alt="Avion de chasse jouet et ses quatre roquettes jouets, maillés en surface" loading="lazy" width="1400" height="690"></a>
+      <a href="#cas-lanceur"><img data-l="fr" src="img/realisations/lanceur_geometrie_fr.jpg" alt="Lanceur de 29 m avec une antenne fouet" loading="lazy"><img data-l="en" src="img/realisations/lanceur_geometrie_en.jpg" alt="Lanceur de 29 m avec une antenne fouet" loading="lazy"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Antenne fouet sur un lanceur</span><span data-l="en">Whip antenna on a launcher</span></h4>
+        <p>
+          <span data-l="fr">Une antenne fouet de 1,6 m montée sur un lanceur de 29 m : le corps de la fusée déforme le diagramme de rayonnement.</span>
+          <span data-l="en">A 1.6 m whip antenna mounted on a 29 m launcher: the rocket body reshapes the radiation pattern.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#cas-lanceur"><span data-l="fr">Diagrammes et SER</span><span data-l="en">Patterns and RCS</span></a>
+        </p>
+      </div>
+    </article>
+    <article class="real">
+      <a href="#cas-avion"><img src="img/realisations/avion_maillage.jpg" alt="Avion de chasse jouet et ses quatre roquettes jouets, maillés en surface" loading="lazy" width="1400" height="690"></a>
       <div class="real-body">
         <h4><span data-l="fr">Avion jouet : ce que quatre roquettes changent à la SER</span><span data-l="en">Toy aircraft: what four rockets do to the radar cross-section</span></h4>
         <p>
@@ -715,12 +742,12 @@
           <span data-l="en">A 19 m toy fighter jet, designed in-house from public dimensions, lit from the side at 300 MHz (λ = 1 m). Four toy rockets under the wings raise the RCS seen from the source from 8.5 to 19.2 dBm² in vertical polarization, i.e. +10.7 dB.</span>
         </p>
         <p class="pub-links">
-          <a href="#avion-ser"><span data-l="fr">Film du champ et diagrammes de SER</span><span data-l="en">Field movie and RCS patterns</span></a>
+          <a href="#cas-avion"><span data-l="fr">Film du champ et diagrammes de SER</span><span data-l="en">Field movie and RCS patterns</span></a>
         </p>
       </div>
     </article>
     <article class="real">
-      <a href="#satellite"><img src="img/realisations/satellite_champ.jpg" alt="Champ électrique autour d'un satellite à deux panneaux et une parabole, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
+      <a href="#cas-satellite"><img src="img/realisations/satellite_champ.jpg" alt="Champ électrique autour d'un satellite à deux panneaux et une parabole, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
       <div class="real-body">
         <h4><span data-l="fr">Onde radio diffractée par un satellite</span><span data-l="en">Radio wave scattered by a satellite</span></h4>
         <p>
@@ -728,12 +755,12 @@
           <span data-l="en">A conducting satellite with two panels and a dish, illuminated by an oblique wave. The field computed by two independent methods, quasi-Trefftz and integral equations, agrees to within 0.5%, and the radar cross-section to within 0.3 dB.</span>
         </p>
         <p class="pub-links">
-          <a href="#satellite"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
+          <a href="#cas-satellite"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
         </p>
       </div>
     </article>
     <article class="real">
-      <a href="#bouddha"><img src="img/realisations/bouddha_champ.jpg" alt="Onde sonore autour d'une statue du Bouddha, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
+      <a href="#cas-bouddha"><img src="img/realisations/bouddha_champ.jpg" alt="Onde sonore autour d'une statue du Bouddha, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
       <div class="real-body">
         <h4><span data-l="fr">Une onde sonore autour d'une statue</span><span data-l="en">A sound wave around a statue</span></h4>
         <p>
@@ -741,12 +768,12 @@
           <span data-l="en">A 1.9 kHz sound wave around the "Cosmic Buddha" (1.51 m), from its laser scan. Two independent methods, quasi-Trefftz and integral equations, agree within 0.6% on the field and 0.07 dB on the acoustic cross-section. 3D model: Smithsonian, CC0.</span>
         </p>
         <p class="pub-links">
-          <a href="#bouddha"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
+          <a href="#cas-bouddha"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
         </p>
       </div>
     </article>
     <article class="real">
-      <a href="#bennu"><img src="img/realisations/bennu_champ.jpg" alt="Champ électrique autour d'une maquette métallique de l'astéroïde Bennu, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
+      <a href="#cas-bennu"><img src="img/realisations/bennu_champ.jpg" alt="Champ électrique autour d'une maquette métallique de l'astéroïde Bennu, dans deux plans de coupe" loading="lazy" width="968" height="480"></a>
       <div class="real-body">
         <h4><span data-l="fr">Ondes radar sur une maquette de l'astéroïde Bennu</span><span data-l="en">Radar waves on a model of asteroid Bennu</span></h4>
         <p>
@@ -754,12 +781,27 @@
           <span data-l="en">A 56 cm metallic model of asteroid Bennu, illuminated by a 2 GHz wave. Two independent methods, quasi-Trefftz and integral equations, agree within 0.4% on the field and 0.03 dB on the radar cross-section. Then a porous dielectric model, with or without a core. Shape model: NASA.</span>
         </p>
         <p class="pub-links">
-          <a href="#bennu"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
+          <a href="#cas-bennu"><span data-l="fr">Film du champ</span><span data-l="en">Field movie</span></a>
+        </p>
+      </div>
+    </article>
+    <article class="real">
+      <a href="#cas-frontiere"><img src="videos/movie_radiation_poster.png" alt="Onde acoustique 2D et erreur au bord du domaine" loading="lazy"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h4>
+        <p>
+          <span data-l="fr">Une condition absorbante du premier ordre laisse des réflexions parasites au bord du domaine de calcul ; une équation intégrale à deux frontières les réduit fortement.</span>
+          <span data-l="en">A first-order absorbing condition leaves spurious reflections at the edge of the computational domain; a two-boundary integral equation greatly reduces them.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#cas-frontiere"><span data-l="fr">Films</span><span data-l="en">Movies</span></a>
         </p>
       </div>
     </article>
   </div>
 
+  <div class="souspage" id="cas-eolienne">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="eolienne-film"><span data-l="fr">Éolienne avec sol : le champ et la SER selon l'angle des pales</span><span data-l="en">Wind turbine with ground: field and radar cross-section versus blade angle</span></h3>
   <p>
     <span data-l="fr">Le rotor tourne de 0 à 120° (il revient alors sur lui-même) en 48 positions. Onde TM de 1,9 MHz (λ = 157 m) plongeant de 10°, avec sol. En haut, le champ autour de l'éolienne ; en dessous, sa SER. Le sol est ici idéalisé : il réfléchit toute l'onde. Un sol réel, terre ou mer, absorbe une partie de l'onde, ce qui réduit fortement l'apport du sol sur terre ; ce calcul avec un sol réel est en préparation.</span>
@@ -819,7 +861,11 @@
     <li><span data-l="fr"><b>Validation</b> : chaque variante est calculée à deux finesses de discrétisation, qui s'accordent à 0,18 dB près au plus (95 % des directions). Il n'y a pas de second calcul indépendant pour les pales composites : c'est la précision du calcul, pas celle du modèle de pale.</span><span data-l="en"><b>Validation</b>: each variant is computed with two discretisation refinements, which agree within 0.18 dB at most (95% of directions). There is no second, independent computation for the composite blades: this is the accuracy of the computation, not of the blade model.</span></li>
     <li><span data-l="fr"><b>Limites</b> : pale pleine et homogène (ε<sub>r</sub> = 2), alors qu'une vraie pale est une coque creuse ; conducteur de foudre épais (30 cm, contre 1 à 2 cm pour un vrai câble : l'écart de SER peut changer de quelques dB) ; sol idéal ; une seule fréquence et une seule polarisation.</span><span data-l="en"><b>Limitations</b>: solid homogeneous blade (ε<sub>r</sub> = 2), whereas a real blade is a hollow shell; thick lightning conductor (30 cm, against 1 to 2 cm for a real cable: the RCS difference may change by a few dB); ideal ground; a single frequency and polarisation.</span></li>
   </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
+  <div class="souspage" id="cas-sol">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="sphere-sol-reel"><span data-l="fr">Sphère au-dessus de la mer ou d'une terre sèche : ce que change un sol réel</span><span data-l="en">Sphere above the sea or dry soil: what a real ground changes</span></h3>
   <p>
     <span data-l="fr">Une sphère métallique de rayon 0,32 λ, dont le centre est à 0,51 λ au-dessus d'un sol plan, éclairée par une onde venant de 56° au-dessus de l'horizon. Trois sols : un sol idéal, qui réfléchit toute l'onde, la mer et une terre sèche (constantes de l'eau de mer et d'une terre sèche à 10 MHz). Remplacer le sol idéal par la mer change la signature radar de 1,4 dB, par une terre sèche de 12,5 dB (95<sup>e</sup> centile sur l'hémisphère) : la terre sèche réfléchit beaucoup moins.</span>
@@ -865,7 +911,11 @@
     <li><span data-l="fr">La réception calculée, 25 élévations par sol, reproduit le diagramme d'émission à moins de 0,001 dB près, comme le veut la réciprocité.</span><span data-l="en">The computed reception, 25 elevations per ground, reproduces the transmit pattern within 0.001 dB, as reciprocity requires.</span></li>
     <li><span data-l="fr">Le diagramme de l'antenne est convergé à mieux que 0,03 dB, et un second calcul indépendant le reproduit à 0,02 dB près pour la mer et la terre sèche. En tout, environ 90 heures·cœurs (plateforme PlaFRIM).</span><span data-l="en">The antenna pattern is converged to better than 0.03 dB, and an independent second computation reproduces it within 0.02 dB for the sea and dry ground. About 90 core-hours in total (PlaFRIM platform).</span></li>
   </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
+  <div class="souspage" id="cas-drone">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="drone-images"><span data-l="fr">Drone : le champ diffracté et les courants de surface</span><span data-l="en">Drone: scattered field and surface currents</span></h3>
   <p>
     <span data-l="fr">Drone hexacoptère d'un mètre d'envergure, seul dans l'espace libre, éclairé de face par une onde de 300 MHz (λ = 1 m), polarisation TE. Géométrie : CAO Rivtech.</span>
@@ -917,7 +967,11 @@
   <ul>
     <li><span data-l="fr"><b>Validation</b> : chaque résultat est refait sur un second maillage (écart d'au plus 0,14 dB, 95<sup>e</sup> centile) et comparé, à 1, 2 et 4 GHz, à un calcul par une seconde formulation (SER monostatique à 0,12 dB près, 95<sup>e</sup> centile). Les courbes comptent un calcul tous les 2° à 1 GHz, tous les 1° à 2 GHz et tous les 0,5° à 4 GHz, au moins 8 points par lobe. Au-delà de 300 MHz, il n'y a pas de second calcul indépendant.</span><span data-l="en"><b>Validation</b>: every result is repeated on a second mesh (difference at most 0.14 dB, 95th percentile) and compared, at 1, 2 and 4 GHz, with a computation using a second formulation (monostatic RCS within 0.12 dB, 95th percentile). The curves have one computation every 2° at 1 GHz, every 1° at 2 GHz and every 0.5° at 4 GHz, at least 8 points per lobe. Above 300 MHz there is no second, independent computation.</span></li>
   </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
+  <div class="souspage" id="cas-antennes">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="antennes"><span data-l="fr">Antennes : cornets en bande X et lentille de Luneburg</span><span data-l="en">Antennas: X-band horns and Luneburg lens</span></h3>
   <div class="videos">
     <figure class="video-card">
@@ -1000,7 +1054,11 @@
       <figcaption><span data-l="fr">SER bistatique, onde de face, dans le plan horizontal et le plan vertical ; en gris, le même drone tout en métal, sans les plastiques. Deux discrétisations indépendantes d'ordre élevé s'accordent à 0,12 dB près.</span><span data-l="en">Bistatic RCS, head-on incidence, in the horizontal and vertical planes; in grey, the same drone all in metal, without the plastics. Two independent high-order discretisations agree within 0.12 dB.</span></figcaption>
     </figure>
   </div>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
+  <div class="souspage" id="cas-lanceur">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="lanceur-antenne"><span data-l="fr">Lanceur avec antenne fouet : le corps de la fusée déforme le diagramme</span><span data-l="en">Launcher with a whip antenna: the rocket body reshapes the pattern</span></h3>
   <p><span data-l="fr">Une antenne fouet de 1,6 m (VHF, 46,8 MHz) montée sur un lanceur de 29 m. Le corps de la fusée, long de plus de quatre longueurs d'onde, porte des courants qui découpent le diagramme de l'antenne en lobes. On calcule aussi la surface équivalente radar (SER) du lanceur. Le modèle est simplifié : courant imposé le long du fouet, sans port d'alimentation, donc ni impédance ni gain réalisé.</span><span data-l="en">A 1.6 m whip antenna (VHF, 46.8 MHz) mounted on a 29 m launcher. The rocket body, more than four wavelengths long, carries currents that split the antenna pattern into lobes. The radar cross-section of the launcher is computed too. The model is simplified: imposed current along the whip, no feed port, hence neither impedance nor realised gain.</span></p>
   <div class="videos">
@@ -1027,7 +1085,11 @@
     <li><span data-l="fr">Sur le lanceur, deux finesses de calcul concordent à 0,03 dB près, et un second calcul indépendant à 0,07 dB près (95 % des directions à moins de 20 dB du maximum).</span><span data-l="en">On the launcher, two resolutions agree within 0.03 dB, and a second, independent computation within 0.07 dB (95% of directions within 20 dB of the maximum).</span></li>
     <li><span data-l="fr">La SER monostatique concorde à 0,15 dB près avec le second calcul. En tout, environ 160 heures·cœurs (plateforme PlaFRIM).</span><span data-l="en">The monostatic radar cross-section agrees within 0.15 dB with the second computation. About 160 core-hours in total (PlaFRIM platform).</span></li>
   </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
+  <div class="souspage" id="cas-avion">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="avion-ser"><span data-l="fr">Avion jouet : le champ et la SER, sans et avec roquettes</span><span data-l="en">Toy aircraft: field and radar cross-section, without and with rockets</span></h3>
   <p>
     <span data-l="fr">Onde de 300 MHz arrivant par le flanc gauche, au ras de l'horizon. SER bistatique dans le plan vertical perpendiculaire à l'avion, en polarisation verticale (V) et horizontale (H).</span>
@@ -1061,7 +1123,11 @@
     <li><span data-l="fr"><b>Film du champ</b> : 218 691 et 249 540 inconnues (maillage à λ/14), résolution en 15 et 22 min sur 16 cœurs, 20 et 25 Go de mémoire ; le champ est évalué en 80 067 points par configuration.</span><span data-l="en"><b>Field movie</b>: 218,691 and 249,540 unknowns (λ/14 mesh), solved in 15 and 22 min on 16 cores, 20 and 25 GB of memory; the field is evaluated at 80,067 points per configuration.</span></li>
     <li><span data-l="fr"><b>Convergence</b> : en passant d'un maillage à λ/14 à un maillage à λ/20, la SER change de moins de 0,04 dB.</span><span data-l="en"><b>Convergence</b>: going from a λ/14 to a λ/20 mesh changes the RCS by less than 0.04 dB.</span></li>
   </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
+  <div class="souspage" id="cas-satellite">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="satellite"><span data-l="fr">Satellite : le champ autour des panneaux et de la parabole</span><span data-l="en">Satellite: the field around the panels and the dish</span></h3>
   <div class="videos">
     <figure class="video-card">
@@ -1079,7 +1145,11 @@
     <li><span data-l="fr"><b>Validation</b> : équations intégrales, 37 200 inconnues, 7 min sur 32 cœurs ; les deux champs diffèrent de 0,5 % (écart quadratique moyen sur les deux plans).</span><span data-l="en"><b>Validation</b>: integral equations, 37,200 unknowns, 7 min on 32 cores; the two fields differ by 0.5% (root-mean-square deviation over both planes).</span></li>
     <li><span data-l="fr"><b>SER</b> : en rétrodiffusion, −11,6 dBm² pour la maquette, soit environ +11,9 dBm² pour le satellite réel à 32 MHz. Les deux méthodes concordent à 0,3 dB près.</span><span data-l="en"><b>Radar cross-section</b>: backscattering −11.6 dBm² for the model, i.e. about +11.9 dBm² for the real satellite at 32 MHz. The two methods agree within 0.3 dB.</span></li>
   </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
+  <div class="souspage" id="cas-bouddha">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="bouddha"><span data-l="fr">Onde sonore autour du « Cosmic Buddha »</span><span data-l="en">Sound wave around the "Cosmic Buddha"</span></h3>
   <div class="videos">
     <figure class="video-card">
@@ -1096,7 +1166,11 @@
     <li><span data-l="fr"><b>Film</b> (plateforme PlaFRIM) : quasi-Trefftz, 2,9 millions d'inconnues, 200 itérations, 22 min sur 16 cœurs.</span><span data-l="en"><b>Movie</b> (PlaFRIM platform): quasi-Trefftz, 2.9 million unknowns, 200 iterations, 22 min on 16 cores.</span></li>
     <li><span data-l="fr"><b>Validation</b> : équations intégrales, 36 002 inconnues, 42 min sur 32 cœurs ; écart de 0,6 % sur le champ et de 0,07 dB sur la SER acoustique.</span><span data-l="en"><b>Validation</b>: integral equations, 36,002 unknowns, 42 min on 32 cores; 0.6% deviation on the field and 0.07 dB on the acoustic cross-section.</span></li>
   </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
+  <div class="souspage" id="cas-bennu">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="bennu"><span data-l="fr">Astéroïde Bennu : le champ autour d'une maquette, métallique puis diélectrique</span><span data-l="en">Asteroid Bennu: the field around a model, metallic then dielectric</span></h3>
   <div class="videos">
     <figure class="video-card">
@@ -1152,8 +1226,12 @@
     <li><span data-l="fr"><b>Sphères de même volume</b> contre la solution exacte, pour les deux calculs : SER à 0,02-0,04 dB près.</span><span data-l="en"><b>Spheres of equal volume</b> against the exact solution, for both computations: radar cross-section within 0.02-0.04 dB.</span></li>
     <li><span data-l="fr">En tout, environ 1 330 heures·cœurs.</span><span data-l="en">About 1,330 core-hours in total.</span></li>
   </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
 
-  <h3><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h3>
+  <div class="souspage" id="cas-frontiere">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  <h3 id="frontiere-acoustique"><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h3>
   <p>
     <span data-l="fr">Même simulation sur [−1,1]², de bord extérieur Σ : à gauche la pression <i>p</i>, à droite l’erreur <i>p</i> − <i>p</i><sub>ref</sub> (échelle ×10).</span>
     <span data-l="en">Same simulation on [−1,1]² with outer boundary Σ: pressure <i>p</i> on the left, error <i>p</i> − <i>p</i><sub>ref</sub> on the right (scale ×10).</span>
@@ -1168,6 +1246,9 @@
       <figcaption>Two-boundary integral equation: the field is radiated from the inner boundary Γ to the outer boundary Σ; the error is much smaller.</figcaption>
     </figure>
   </div>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
+
 </section>
 
 <!-- ============ MÉTHODES ============ -->

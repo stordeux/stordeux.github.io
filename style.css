@@ -308,3 +308,9 @@ ul.themes ul.talklinks li::before { content: "▸"; position: absolute; left: 0;
 }
 .subtabs a:hover { text-decoration: none; border-color: var(--warm); }
 .subtabs a.active { background: var(--warm); border-color: var(--warm); color: var(--nav); font-weight: 600; }
+
+/* Sous-pages de l'onglet Cas (2026-12-14) */
+.souspage[hidden], .realisations[hidden], .cas-intro[hidden] { display: none !important; }
+.retour { margin: .8rem 0 1.2rem; font-size: .95rem; }
+.retour a { text-decoration: none; }
+.real > a { display: block; }
