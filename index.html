@@ -786,6 +786,19 @@
       </div>
     </article>
     <article class="real">
+      <a href="#cas-impulsion"><img src="img/realisations/impulsion_sphere_carte.jpg" alt="Impulsion radar diffractée par une sphère métallique" loading="lazy"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Une impulsion radar sur une sphère</span><span data-l="en">A radar pulse on a sphere</span></h4>
+        <p>
+          <span data-l="fr">Une seule impulsion, une seule simulation dans le temps : la signature radar sur toute la bande de fréquences, à 0,15 dB de la solution exacte.</span>
+          <span data-l="en">One pulse, one time-domain simulation: the radar signature over the whole frequency band, within 0.15 dB of the exact solution.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#cas-impulsion"><span data-l="fr">Film et courbes</span><span data-l="en">Movie and curves</span></a>
+        </p>
+      </div>
+    </article>
+    <article class="real">
       <a href="#cas-frontiere"><img src="videos/movie_radiation_poster.png" alt="Onde acoustique 2D et erreur au bord du domaine" loading="lazy"></a>
       <div class="real-body">
         <h4><span data-l="fr">Frontière artificielle : onde acoustique 2D</span><span data-l="en">Artificial boundary: 2D acoustic wave</span></h4>
@@ -1225,6 +1238,38 @@
     <li><span data-l="fr"><b>Second calcul indépendant</b> : autre méthode, autre discrétisation. Les deux concordent à mieux que 0,1 dB sur la SER et à 0,4 % sur l'extinction, pour les six maquettes.</span><span data-l="en"><b>Independent second computation</b>: another method, another discretisation. The two agree within 0.1 dB on the radar cross-section and 0.4% on extinction, for all six models.</span></li>
     <li><span data-l="fr"><b>Sphères de même volume</b> contre la solution exacte, pour les deux calculs : SER à 0,02-0,04 dB près.</span><span data-l="en"><b>Spheres of equal volume</b> against the exact solution, for both computations: radar cross-section within 0.02-0.04 dB.</span></li>
     <li><span data-l="fr">En tout, environ 1 330 heures·cœurs.</span><span data-l="en">About 1,330 core-hours in total.</span></li>
+  </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
+
+  <div class="souspage" id="cas-impulsion">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  <h3 id="impulsion-sphere"><span data-l="fr">Une impulsion radar sur une sphère : toute la bande en un seul calcul</span><span data-l="en">A radar pulse on a sphere: the whole band in one computation</span></h3>
+  <p>
+    <span data-l="fr">Une seule impulsion radar frappe une sphère métallique : on suit l'onde réfléchie et l'onde qui fait le tour de la sphère, et une seule simulation dans le temps donne la signature radar sur toute la bande de fréquences. L'impulsion est émise par une petite antenne lointaine ; la signature radar s'obtient par transformée de Fourier de l'écho, et on la compare à la solution exacte.</span>
+    <span data-l="en">A single radar pulse hits a metallic sphere: the reflected wave and the wave creeping around the sphere can be followed, and one single time-domain simulation gives the radar signature over the whole band. The pulse is emitted by a small distant antenna; the radar signature is obtained by a Fourier transform of the echo and compared with the exact solution.</span>
+  </p>
+  <div class="videos">
+    <figure class="video-card">
+      <video autoplay muted loop playsinline controls preload="auto" poster="videos/impulsion_sphere_champ_poster.jpg" width="720" height="720"><source src="videos/impulsion_sphere_champ.mp4" type="video/mp4"></video>
+      <figcaption><span data-l="fr">Champ électrique dans le plan vertical de l'antenne : l'impulsion monte depuis le bas, frappe la sphère (en gris), se réfléchit vers le bas et contourne la sphère. L'échelle de couleur est fixe ; le front incident est saturé pour laisser voir l'écho.</span><span data-l="en">Electric field in the vertical plane of the antenna: the pulse rises from below, hits the sphere (grey), is reflected downwards and creeps around the sphere. The colour scale is fixed; the incident front is saturated so that the echo can be seen.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/impulsion_echo_fr.jpg" alt="Impulsion incidente et écho renvoyé vers le radar, calcul contre solution exacte" loading="lazy" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/impulsion_echo_en.jpg" alt="Incident pulse and echo sent back to the radar, computation against exact solution" loading="lazy" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">En haut, l'impulsion qui arrive sur la sphère ; en bas, l'écho renvoyé vers le radar. On voit la réflexion directe, puis l'onde qui a fait le tour de la sphère. Le calcul (cercles) suit la solution exacte (trait).</span><span data-l="en">Top: the pulse arriving on the sphere; bottom: the echo sent back to the radar. The direct reflection comes first, then the wave that has crept around the sphere. The computation (circles) follows the exact solution (line).</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/impulsion_ser_fr.jpg" alt="Signature radar de la sphère selon la fréquence, tirée d'une seule impulsion" loading="lazy" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/impulsion_ser_en.jpg" alt="Radar signature of the sphere versus frequency, from a single pulse" loading="lazy" style="width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Signature radar selon la fréquence, tirée de cette seule simulation, contre la solution exacte. En bas, l'écart en dB ; la courbe en tirets montre, pour mémoire, un calcul précédent où la sphère était décrite moins finement. Bandes grises : hors de la bande de l'impulsion.</span><span data-l="en">Radar signature versus frequency, from this single simulation, against the exact solution. Bottom: the gap in dB; the dashed curve shows, for reference, an earlier computation where the sphere was described less finely. Grey bands: outside the band of the pulse.</span></figcaption>
+    </figure>
+  </div>
+  <p><b><span data-l="fr">Validation</span><span data-l="en">Validation</span></b></p>
+  <ul>
+    <li><span data-l="fr">L'écho calculé suit la solution exacte dans le temps, à 0,3 % du pic au plus.</span><span data-l="en">The computed echo follows the exact solution in time, within 0.3 % of the peak.</span></li>
+    <li><span data-l="fr">La signature radar tirée de cette seule simulation est juste à 0,15 dB près sur toute la bande de l'impulsion.</span><span data-l="en">The radar signature obtained from this single simulation is within 0.15 dB over the whole band of the pulse.</span></li>
+    <li><span data-l="fr">En tout, environ 150 heures·cœurs (plateforme PlaFRIM).</span><span data-l="en">About 150 core-hours in all (PlaFRIM platform).</span></li>
   </ul>
   <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   </div>
