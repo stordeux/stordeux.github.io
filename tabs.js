@@ -6,6 +6,7 @@
   // Onglets regroupés (2026-12-13) : l'onglet du menu couvre plusieurs sous-onglets, choisis par une rangée de pastilles
   var GROUPS = {
     recherche: [['publications', 'Publications', 'Publications'], ['exposes', 'Exposés', 'Talks'], ['encadrement', 'Encadrement', 'Students']],
+    jeunepublic: [['jeune-public', 'Mes apps', 'My apps'], ['ressources', 'Ressources extérieures', 'External resources'], ['instituts', 'Histoire des instituts', 'History of the institutes']],
     calcul: [['methodes', 'Méthodes', 'Methods'], ['cas', 'Cas de calcul', 'Case studies'], ['codes', 'Codes', 'Codes']]
   };
   var groupOf = {};
