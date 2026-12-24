@@ -819,8 +819,8 @@
       <div class="real-body">
         <h4><span data-l="fr">Avion jouet : ce que quatre roquettes changent à la SER</span><span data-l="en">Toy aircraft: what four rockets do to the radar cross-section</span></h4>
         <p>
-          <span data-l="fr">Avion de chasse jouet de 19 m, dessiné par nos soins d'après des cotes publiques, éclairé par le flanc à 300 MHz (λ = 1 m). Quatre roquettes jouets sous les ailes font passer la SER vue de la source de 8,5 à 19,2 dBm² (onde émise en polarisation verticale ; SER totale, les deux polarisations reçues), soit +10,7 dB.</span>
-          <span data-l="en">A 19 m toy fighter jet, designed in-house from public dimensions, lit from the side at 300 MHz (λ = 1 m). Four toy rockets under the wings raise the RCS seen from the source from 8.5 to 19.2 dBm² (transmitted polarisation V; total RCS, both received polarisations), i.e. +10.7 dB.</span>
+          <span data-l="fr">Avion de chasse jouet de 19 m, dessiné par nos soins d'après des cotes publiques, éclairé par le flanc à 300 MHz (λ = 1 m). Quatre roquettes jouets sous les ailes font passer la SER vue de la source de 6,0 à 18,9 dBm² en VV (émission et réception verticales), soit +12,8 dB.</span>
+          <span data-l="en">A 19 m toy fighter jet, designed in-house from public dimensions, lit from the side at 300 MHz (λ = 1 m). Four toy rockets under the wings raise the RCS seen from the source from 6.0 to 18.9 dBm² in VV (vertical transmit and receive), i.e. +12.8 dB.</span>
         </p>
         <p class="pub-links">
           <a href="#cas-avion"><span data-l="fr">Film du champ et diagrammes de SER</span><span data-l="en">Field movie and RCS patterns</span></a>
@@ -1076,9 +1076,9 @@
   </p>
   <div class="videos">
     <figure class="video-card">
-      <img data-l="fr" src="img/realisations/drone_hf_mono_fr.png" alt="SER monostatique du drone à 1, 2 et 4 GHz" loading="lazy" width="1400" height="1080" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
-      <img data-l="en" src="img/realisations/drone_hf_mono_en.png" alt="Monostatic RCS of the drone at 1, 2 and 4 GHz" loading="lazy" width="1400" height="1080" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
-      <figcaption><span data-l="fr">SER monostatique dans le plan horizontal, du radar de face (0°) au radar à l'arrière (180°), à 1, 2 et 4 GHz, onde émise en polarisation verticale ou horizontale ; SER totale (les deux polarisations reçues).</span><span data-l="en">Monostatic RCS in the horizontal plane, from the radar in front (0°) to the radar behind (180°), at 1, 2 and 4 GHz, transmitted polarisation V or H; total RCS (both received polarisations).</span></figcaption>
+      <img data-l="fr" src="img/realisations/drone_vv_hh_1_2_4ghz_fr.png" alt="SER monostatique du drone à 1, 2 et 4 GHz" loading="lazy" width="1400" height="1080" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/drone_vv_hh_1_2_4ghz_en.png" alt="Monostatic RCS of the drone at 1, 2 and 4 GHz" loading="lazy" width="1400" height="1080" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">SER monostatique dans le plan horizontal, du radar de face (0°) au radar à l'arrière (180°), à 1, 2 et 4 GHz, en VV et en HH (réception dans la polarisation émise).</span><span data-l="en">Monostatic RCS in the horizontal plane, from the radar in front (0°) to the radar behind (180°), at 1, 2 and 4 GHz, in VV and HH (reception in the transmitted polarisation).</span></figcaption>
     </figure>
     <figure class="video-card">
       <img data-l="fr" src="img/realisations/drone_hf_bi8_fr.png" alt="SER bistatique du drone à 8 GHz, deux maillages" loading="lazy" width="1400" height="860" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
@@ -1087,7 +1087,7 @@
     </figure>
   </div>
   <ul>
-    <li><span data-l="fr"><b>Validation</b> : chaque résultat est refait sur un second maillage (écart d'au plus 0,14 dB, 95<sup>e</sup> centile) et comparé, à 1, 2 et 4 GHz, à un calcul par une seconde formulation (SER monostatique à 0,12 dB près, 95<sup>e</sup> centile). Les courbes comptent un calcul tous les 2° à 1 GHz, tous les 1° à 2 GHz et tous les 0,5° à 4 GHz, au moins 8 points par lobe. Au-delà de 300 MHz, il n'y a pas de second calcul indépendant.</span><span data-l="en"><b>Validation</b>: every result is repeated on a second mesh (difference at most 0.14 dB, 95th percentile) and compared, at 1, 2 and 4 GHz, with a computation using a second formulation (monostatic RCS within 0.12 dB, 95th percentile). The curves have one computation every 2° at 1 GHz, every 1° at 2 GHz and every 0.5° at 4 GHz, at least 8 points per lobe. Above 300 MHz there is no second, independent computation.</span></li>
+    <li><span data-l="fr"><b>Contrôle</b> : en VV et HH, deux maillages s'accordent à 0,05 dB près (95<sup>e</sup> centile) à 1 et 2 GHz ; à 4 GHz, un seul maillage a été gardé. À 8 GHz, la figure superpose deux maillages. Les courbes comptent un calcul tous les 2° à 1 GHz, tous les 1° à 2 GHz et tous les 0,5° à 4 GHz, au moins 8 points par lobe. Au-delà de 300 MHz, il n'y a pas de second calcul indépendant.</span><span data-l="en"><b>Check</b>: in VV and HH, two meshes agree within 0.05 dB (95th percentile) at 1 and 2 GHz; at 4 GHz only one mesh was kept. At 8 GHz, the figure superimposes two meshes. The curves have one computation every 2° at 1 GHz, every 1° at 2 GHz and every 0.5° at 4 GHz, at least 8 points per lobe. Above 300 MHz there is no second, independent computation.</span></li>
   </ul>
   <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   </div>
@@ -1214,8 +1214,8 @@
   <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   <h3 id="avion-ser"><span data-l="fr">Avion jouet : le champ et la SER, sans et avec roquettes</span><span data-l="en">Toy aircraft: field and radar cross-section, without and with rockets</span></h3>
   <p>
-    <span data-l="fr">Onde de 300 MHz arrivant par le flanc gauche, au ras de l'horizon. SER bistatique dans le plan vertical perpendiculaire à l'avion, pour une onde émise en polarisation verticale (V) ou horizontale (H) ; SER totale (les deux polarisations reçues).</span>
-    <span data-l="en">300 MHz wave coming from the left side, at grazing incidence. Bistatic RCS in the vertical plane perpendicular to the aircraft, for a transmitted polarisation V or H; total RCS (both received polarisations).</span>
+    <span data-l="fr">Onde de 300 MHz arrivant par le flanc gauche, au ras de l'horizon. SER bistatique dans le plan vertical perpendiculaire à l'avion : en VV et HH (réception dans la polarisation émise) pour les roquettes, et en SER totale (les deux polarisations reçues, onde émise en V ou en H) pour le revêtement.</span>
+    <span data-l="en">300 MHz wave coming from the left side, at grazing incidence. Bistatic RCS in the vertical plane perpendicular to the aircraft: in VV and HH (reception in the transmitted polarisation) for the rockets, and as total RCS (both received polarisations, V or H transmitted) for the coating.</span>
   </p>
   <div class="videos">
     <figure class="video-card">
@@ -1231,8 +1231,9 @@
       <figcaption><span data-l="fr">Le même avion avec quatre roquettes jouets sous les ailes.</span><span data-l="en">The same aircraft with four toy rockets under the wings.</span></figcaption>
     </figure>
     <figure class="video-card">
-      <img src="img/realisations/avion_ser_roquettes.jpg" alt="SER bistatique de l'avion jouet sans et avec quatre roquettes" loading="lazy" width="1400" height="560" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
-      <figcaption><span data-l="fr">Sans roquette (bleu) et avec quatre roquettes jouets (orange). Vue depuis la source, la SER passe de 8,5 à 19,2 dBm² pour une onde émise en V (+10,7 dB) et de 8,9 à 13,7 dBm² pour une onde émise en H (+4,8 dB). SER totale (les deux polarisations reçues) ; « polarisation V » et « H » dans la figure désignent l'onde émise.</span><span data-l="en">Without rockets (blue) and with four toy rockets (orange). Seen from the source, the RCS rises from 8.5 to 19.2 dBm² for a transmitted V wave (+10.7 dB) and from 8.9 to 13.7 dBm² for a transmitted H wave (+4.8 dB). Total RCS (both received polarisations); “V” and “H” in the figure refer to the transmitted wave.</span></figcaption>
+      <img data-l="fr" src="img/realisations/avion_vv_hh_roquettes_fr.jpg" alt="SER bistatique de l'avion jouet sans et avec quatre roquettes, en VV et HH" loading="lazy" width="1400" height="560" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/avion_vv_hh_roquettes_en.jpg" alt="Bistatic RCS of the toy aircraft without and with four rockets, in VV and HH" loading="lazy" width="1400" height="560" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Sans roquette (bleu) et avec quatre roquettes jouets (orange). Vue depuis la source, la SER passe de 6,0 à 18,9 dBm² en VV (+12,8 dB) et de 6,7 à 12,5 dBm² en HH (+5,7 dB), avec réception dans la polarisation émise.</span><span data-l="en">Without rockets (blue) and with four toy rockets (orange). Seen from the source, the RCS rises from 6.0 to 18.9 dBm² in VV (+12.8 dB) and from 6.7 to 12.5 dBm² in HH (+5.7 dB), with reception in the transmitted polarisation.</span></figcaption>
     </figure>
     <figure class="video-card">
       <img src="img/realisations/avion_ser_revetement.jpg" alt="SER bistatique de l'avion jouet en métal nu et avec un revêtement jouet" loading="lazy" width="1400" height="560" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
