@@ -755,6 +755,19 @@
       </div>
     </article>
     <article class="real">
+      <a href="#cas-a320"><img src="img/realisations/a320_carte.jpg" alt="Un A320 dans une onde radar de 300 MHz arrivant à 45°, trois coupes du champ" loading="lazy" width="968" height="544"></a>
+      <div class="real-body">
+        <h4><span data-l="fr">Un A320 dans une onde radar</span><span data-l="en">An A320 in a radar wave</span></h4>
+        <p>
+          <span data-l="fr">Un A320 à imprimer, mis à l'échelle de l'avion réel, dans une onde de 100 MHz à 1 GHz. L'onde le contourne, l'avion fait de l'ombre, et son écho est le plus fort par le travers. À 100 et 300 MHz, la méthode haute fréquence et la méthode haute fidélité donnent le même écho, à 0,1 dB près en médiane.</span>
+          <span data-l="en">A printable A320, scaled to the real aircraft, in a wave from 100 MHz to 1 GHz. The wave goes around it, the aircraft casts a shadow, and its echo is strongest broadside. At 100 and 300 MHz, the high-frequency method and the high-fidelity method give the same echo, within 0.1 dB in median.</span>
+        </p>
+        <p class="pub-links">
+          <a href="#cas-a320"><span data-l="fr">Écho radar et coupes du champ</span><span data-l="en">Radar echo and field slices</span></a>
+        </p>
+      </div>
+    </article>
+    <article class="real">
       <a href="#cas-hf"><img data-l="fr" src="videos/hf_cube10_fr_poster.jpg" alt="Un cube métallique dans une onde : méthode haute fréquence et méthode haute fidélité côte à côte" loading="lazy" width="1920" height="840"><img data-l="en" src="videos/hf_cube10_en_poster.jpg" alt="A metal cube in a wave: high-frequency and high-fidelity methods side by side" loading="lazy" width="1920" height="840"></a>
       <div class="real-body">
         <h4><span data-l="fr">Haute fréquence et haute fidélité, côte à côte</span><span data-l="en">High frequency and high fidelity, side by side</span></h4>
@@ -1769,6 +1782,143 @@
     <li><span data-l="fr"><b>Drone</b> : forme tirée de la CAO de Rivtech, supposée tout en métal et sans hélices ; un vrai drone, surtout en composite et en plastique, donnera d'autres chiffres. Supports en métal sans pertes, une seule fréquence.</span><span data-l="en"><b>Drone</b>: shape taken from Rivtech's CAD, assumed all metal and without propellers; a real drone, mostly composite and plastic, would give other figures. Lossless metal supports, one frequency.</span></li>
     <li><span data-l="fr"><b>Contrôle</b> : pour le drone et les quatre supports, un second calcul indépendant redonne le gain à 0,21 dB près au plus dans les directions fortes, et l'échange entre les deux antennes à 0,08 dB près. Pour le panneau, le gain visé bouge de 0,13 dB au plus quand le calcul est affiné au bord des antennes ; il n'y a pas de second calcul indépendant.</span><span data-l="en"><b>Check</b>: for the drone and the four supports, a second, independent computation gives the gain within 0.21 dB at most in the strong directions, and the exchange between the two antennas within 0.08 dB. For the panel, the aimed gain changes by 0.13 dB at most when the computation is refined at the antenna edges; there is no second, independent computation.</span></li>
     <li><span data-l="fr"><b>Limites</b> : aucune mesure.</span><span data-l="en"><b>Limits</b>: no measurement.</span></li>
+  </ul>
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  </div>
+
+  <div class="souspage" id="cas-a320">
+  <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
+  <h3 id="a320"><span data-l="fr">Un A320 dans une onde radar</span><span data-l="en">An A320 in a radar wave</span></h3>
+  <p><span data-l="fr">Une onde radar de 100 MHz à 1 GHz arrive sur un avion de ligne. Les cartes montrent les crêtes (rouge) et les creux (bleu) du champ électrique vertical à un instant donné. L'avion est dessiné par-dessus les coupes pour rester entier, même là où une coupe devrait le cacher.</span><span data-l="en">A radar wave from 100 MHz to 1 GHz reaches an airliner. The maps show the crests (red) and troughs (blue) of the vertical electric field at one instant. The aircraft is drawn over the slices so that it stays whole, even where a slice should hide it.</span></p>
+  <div class="videos">
+    <figure class="video-card">
+      <img data-l="fr" src="img/realisations/a320_ser_fr.jpg" alt="SER de l'A320 à 100 et 300 MHz selon l'azimut" loading="lazy" width="1430" height="1040" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <img data-l="en" src="img/realisations/a320_ser_en.jpg" alt="RCS of the A320 at 100 and 300 MHz versus azimuth" loading="lazy" width="1430" height="1040" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">Ce que l'avion renvoie vers le radar, selon la direction d'où vient l'onde, de face (à gauche) à l'arrière (à droite). L'écho est le plus fort par le travers, quand l'onde frappe le flanc du fuselage.</span><span data-l="en">What the aircraft sends back to the radar, depending on where the wave comes from, from nose-on (left) to tail-on (right). The echo is strongest broadside, when the wave hits the side of the fuselage.</span></figcaption>
+    </figure>
+  </div>
+  <table class="valid" style="width:100%;border-collapse:collapse;font-size:.92rem;margin:.6em 0 1.2em">
+    <thead><tr><th><span data-l="fr">Fréquence</span><span data-l="en">Frequency</span></th><th>Polarisation</th><th><span data-l="fr">De face</span><span data-l="en">Nose-on</span></th><th><span data-l="fr">Travers</span><span data-l="en">Broadside</span></th><th><span data-l="fr">Arrière</span><span data-l="en">Tail-on</span></th><th>Maximum</th></tr></thead>
+    <tbody>
+      <tr><td>100 MHz</td><td><span data-l="fr">horizontale</span><span data-l="en">horizontal</span></td><td><span data-l="fr">17,7</span><span data-l="en">17.7</span></td><td><span data-l="fr">36,0</span><span data-l="en">36.0</span></td><td><span data-l="fr">14,7</span><span data-l="en">14.7</span></td><td><span data-l="fr">36,0</span><span data-l="en">36.0</span></td></tr>
+      <tr><td>100 MHz</td><td><span data-l="fr">verticale</span><span data-l="en">vertical</span></td><td><span data-l="fr">20,0</span><span data-l="en">20.0</span></td><td><span data-l="fr">38,9</span><span data-l="en">38.9</span></td><td><span data-l="fr">19,4</span><span data-l="en">19.4</span></td><td><span data-l="fr">38,9</span><span data-l="en">38.9</span></td></tr>
+      <tr><td>300 MHz</td><td><span data-l="fr">horizontale</span><span data-l="en">horizontal</span></td><td><span data-l="fr">24,3</span><span data-l="en">24.3</span></td><td><span data-l="fr">31,9</span><span data-l="en">31.9</span></td><td><span data-l="fr">15,7</span><span data-l="en">15.7</span></td><td><span data-l="fr">38,5</span><span data-l="en">38.5</span></td></tr>
+      <tr><td>300 MHz</td><td><span data-l="fr">verticale</span><span data-l="en">vertical</span></td><td><span data-l="fr">23,9</span><span data-l="en">23.9</span></td><td><span data-l="fr">37,4</span><span data-l="en">37.4</span></td><td><span data-l="fr">9,1</span><span data-l="en">9.1</span></td><td><span data-l="fr">41,2</span><span data-l="en">41.2</span></td></tr>
+    </tbody>
+  </table>
+  <p><span data-l="fr">SER en dBm².</span><span data-l="en">RCS in dBsm.</span></p>
+  <h4><span data-l="fr">Le champ autour de l’avion à 100 MHz</span><span data-l="en">The field around the aircraft at 100 MHz</span></h4>
+  <p><span data-l="fr">Rouge et bleu : les crêtes et les creux du champ électrique vertical, à un instant donné. Une oscillation complète mesure une longueur d’onde, soit 3 m. Du côté éclairé, l’onde qui arrive et l’onde renvoyée se superposent ; de l’autre côté, l’avion fait de l’ombre.</span><span data-l="en">Red and blue: the crests and troughs of the vertical electric field at one instant. One full oscillation is one wavelength, 3 m. On the lit side, the incoming and reflected waves add up; on the other side, the aircraft casts a shadow.</span></p>
+  <div class="videos">
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ100_0_trois_quarts.jpg" alt="100 MHz, nose-on wave, horizontal slice at wing level." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">100 MHz, onde de face, coupe horizontale au niveau des ailes.</span><span data-l="en">100 MHz, nose-on wave, horizontal slice at wing level.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ100_45_trois_quarts.jpg" alt="100 MHz, wave arriving at 45° from the axis, same slice." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">100 MHz, onde arrivant à 45° de l'axe, même coupe.</span><span data-l="en">100 MHz, wave arriving at 45° from the axis, same slice.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ100_0_dessus.jpg" alt="100 MHz, nose-on wave, top view." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">100 MHz, onde de face, vue de dessus.</span><span data-l="en">100 MHz, nose-on wave, top view.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ100_0_cote.jpg" alt="100 MHz, nose-on wave, vertical slice along the fuselage axis." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">100 MHz, onde de face, coupe verticale dans l'axe du fuselage.</span><span data-l="en">100 MHz, nose-on wave, vertical slice along the fuselage axis.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ100_45_dessus.jpg" alt="100 MHz, wave arriving at 45° from the axis, top view." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">100 MHz, onde arrivant à 45° de l'axe, vue de dessus.</span><span data-l="en">100 MHz, wave arriving at 45° from the axis, top view.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_coupes_trois_100_0.jpg" alt="100 MHz, nose-on wave, three slices: horizontal, along the axis and across the wings." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">100 MHz, onde de face, trois coupes : horizontale, dans l'axe et en travers des ailes.</span><span data-l="en">100 MHz, nose-on wave, three slices: horizontal, along the axis and across the wings.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_coupes_trois_100_45.jpg" alt="100 MHz, wave at 45° from the axis, three slices." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">100 MHz, onde à 45° de l'axe, trois coupes.</span><span data-l="en">100 MHz, wave at 45° from the axis, three slices.</span></figcaption>
+    </figure>
+  </div>
+  <h4><span data-l="fr">Le champ autour de l’avion à 300 MHz</span><span data-l="en">The field around the aircraft at 300 MHz</span></h4>
+  <p><span data-l="fr">Rouge et bleu : les crêtes et les creux du champ électrique vertical, à un instant donné. Une oscillation complète mesure une longueur d’onde, soit 1 m. Du côté éclairé, l’onde qui arrive et l’onde renvoyée se superposent ; de l’autre côté, l’avion fait de l’ombre.</span><span data-l="en">Red and blue: the crests and troughs of the vertical electric field at one instant. One full oscillation is one wavelength, 1 m. On the lit side, the incoming and reflected waves add up; on the other side, the aircraft casts a shadow.</span></p>
+  <div class="videos">
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ300_0_trois_quarts.jpg" alt="300 MHz, nose-on wave, horizontal slice at wing level." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">300 MHz, onde de face, coupe horizontale au niveau des ailes.</span><span data-l="en">300 MHz, nose-on wave, horizontal slice at wing level.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ300_45_trois_quarts.jpg" alt="300 MHz, wave arriving at 45° from the axis, same slice." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">300 MHz, onde arrivant à 45° de l'axe, même coupe.</span><span data-l="en">300 MHz, wave arriving at 45° from the axis, same slice.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ300_0_dessus.jpg" alt="300 MHz, nose-on wave, top view." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">300 MHz, onde de face, vue de dessus.</span><span data-l="en">300 MHz, nose-on wave, top view.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ300_0_cote.jpg" alt="300 MHz, nose-on wave, vertical slice along the fuselage axis." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">300 MHz, onde de face, coupe verticale dans l'axe du fuselage.</span><span data-l="en">300 MHz, nose-on wave, vertical slice along the fuselage axis.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ300_45_dessus.jpg" alt="300 MHz, wave arriving at 45° from the axis, top view." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">300 MHz, onde arrivant à 45° de l'axe, vue de dessus.</span><span data-l="en">300 MHz, wave arriving at 45° from the axis, top view.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_coupes_trois_300_0.jpg" alt="300 MHz, nose-on wave, three slices." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">300 MHz, onde de face, trois coupes.</span><span data-l="en">300 MHz, nose-on wave, three slices.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_coupes_trois_300_45.jpg" alt="300 MHz, wave at 45° from the axis, three slices." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">300 MHz, onde à 45° de l'axe, trois coupes.</span><span data-l="en">300 MHz, wave at 45° from the axis, three slices.</span></figcaption>
+    </figure>
+  </div>
+  <h4><span data-l="fr">Le champ autour de l’avion à 1 GHz</span><span data-l="en">The field around the aircraft at 1 GHz</span></h4>
+  <p><span data-l="fr">Rouge et bleu : les crêtes et les creux du champ électrique vertical, à un instant donné. Une oscillation complète mesure une longueur d’onde, soit 30 cm. Du côté éclairé, l’onde qui arrive et l’onde renvoyée se superposent ; de l’autre côté, l’avion fait de l’ombre.</span><span data-l="en">Red and blue: the crests and troughs of the vertical electric field at one instant. One full oscillation is one wavelength, 30 cm. On the lit side, the incoming and reflected waves add up; on the other side, the aircraft casts a shadow.</span></p>
+  <div class="videos">
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ1000_0_dessus.jpg" alt="1 GHz, nose-on wave, top view." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">1 GHz, onde de face, vue de dessus.</span><span data-l="en">1 GHz, nose-on wave, top view.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ1000_0_cote.jpg" alt="1 GHz, nose-on wave, vertical slice along the fuselage axis." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">1 GHz, onde de face, coupe verticale dans l'axe du fuselage.</span><span data-l="en">1 GHz, nose-on wave, vertical slice along the fuselage axis.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ1000_45_dessus.jpg" alt="1 GHz, wave arriving at 45° from the axis, top view." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">1 GHz, onde arrivant à 45° de l'axe, vue de dessus.</span><span data-l="en">1 GHz, wave arriving at 45° from the axis, top view.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ1000_0_zoom_nez.jpg" alt="1 GHz, nose-on wave, close-up on the nose." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">1 GHz, onde de face, gros plan sur le nez.</span><span data-l="en">1 GHz, nose-on wave, close-up on the nose.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ1000_45_zoom_nez.jpg" alt="1 GHz, wave at 45° from the axis, close-up on the nose." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">1 GHz, onde à 45° de l'axe, gros plan sur le nez.</span><span data-l="en">1 GHz, wave at 45° from the axis, close-up on the nose.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_champ1000_45_zoom_aile.jpg" alt="1 GHz, wave at 45° from the axis, close-up on the wing." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">1 GHz, onde à 45° de l'axe, gros plan sur l'aile.</span><span data-l="en">1 GHz, wave at 45° from the axis, close-up on the wing.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_coupes_nez_1000_0.jpg" alt="1 GHz, nose-on wave, around the nose in 3D: horizontal slice and slice along the axis." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">1 GHz, onde de face, autour du nez en 3D : coupe horizontale et coupe dans l'axe.</span><span data-l="en">1 GHz, nose-on wave, around the nose in 3D: horizontal slice and slice along the axis.</span></figcaption>
+    </figure>
+    <figure class="video-card">
+      <img src="img/realisations/a320_coupes_nez_1000_45.jpg" alt="1 GHz, wave at 45° from the axis, around the nose in 3D." loading="lazy" width="1600" height="900" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">1 GHz, onde à 45° de l'axe, autour du nez en 3D.</span><span data-l="en">1 GHz, wave at 45° from the axis, around the nose in 3D.</span></figcaption>
+    </figure>
+  </div>
+  <div class="videos">
+    <figure class="video-card">
+      <img src="img/realisations/a320_maillage.jpg" alt="The aircraft surface used at 100 MHz: 20,466 triangles about 30 cm across." loading="lazy" width="1600" height="756" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff">
+      <figcaption><span data-l="fr">La surface de l'avion utilisée à 100 MHz : 20 466 triangles d'environ 30 cm.</span><span data-l="en">The aircraft surface used at 100 MHz: 20,466 triangles about 30 cm across.</span></figcaption>
+    </figure>
+  </div>
+  <ul>
+    <li><span data-l="fr"><b>Forme</b> : « A320 » de Matt, Printables, modèle 961646, licence Creative Commons Attribution (CC BY). Nous l'avons mise à l'échelle de l'avion réel, avons bouché les entrées des moteurs, lissé les détails à 8 cm et remaillé la surface. Ce n'est donc pas la géométrie d'Airbus.</span><span data-l="en"><b>Shape</b>: "A320" by Matt, Printables, model 961646, Creative Commons Attribution licence (CC BY). We scaled it to the real aircraft, closed the engine intakes, smoothed details to 8 cm and remeshed the surface. It is therefore not Airbus's geometry.</span></li>
+    <li><span data-l="fr"><b>Hypothèses</b> : avion entièrement en métal sans pertes, sans hublots, antennes ni matériaux composites. Ces résultats illustrent le calcul ; ils ne donnent pas la signature d'un A320 réel.</span><span data-l="en"><b>Assumptions</b>: an all-metal lossless aircraft, with no windows, antennas or composite materials. These results illustrate the computation; they do not give the signature of a real A320.</span></li>
+    <li><span data-l="fr"><b>Écho, deux méthodes</b> : les courbes viennent de la méthode haute fréquence. À 100 MHz, la méthode haute fidélité les redonne sur 360 azimuts avec un écart médian de 0,04 dB (polarisation horizontale) et 0,05 dB (verticale), 0,43 dB au plus. À 300 MHz, dix échos ont été recalculés par la méthode haute fidélité (cinq azimuts de 0 à 180°, deux polarisations) : 0,44 dB d'écart au plus, 0,09 dB en médiane. Dans 360 directions autour de l'avion, pour deux ondes, l'écart médian est de 0,13 et 0,09 dB.</span><span data-l="en"><b>Echo, two methods</b>: the curves come from the high-frequency method. At 100 MHz, the high-fidelity method reproduces them over 360 azimuths with a median difference of 0.04 dB (horizontal polarisation) and 0.05 dB (vertical), 0.43 dB at most. At 300 MHz, ten echoes were recomputed with the high-fidelity method (five azimuths from 0 to 180°, two polarisations): 0.44 dB difference at most, 0.09 dB in median. In 360 directions around the aircraft, for two waves, the median difference is 0.13 and 0.09 dB.</span></li>
+    <li><span data-l="fr"><b>Coupes</b> : à 100 MHz, la coupe horizontale et la coupe dans l'axe viennent de la méthode haute fidélité, la coupe en travers des ailes de la méthode haute fréquence ; entre les deux, l'écart est de 0,2 % de l'onde incidente à plus de 3 m de l'avion et de 0,7 % entre 0,3 et 1 m. À 300 MHz et 1 GHz, toutes les coupes viennent de la méthode haute fréquence. Contrôle interne : à l'intérieur de l'avion, où le champ doit être nul, il reste en médiane au plus 1,1 % (100 MHz), 0,3 % (300 MHz) et 0,1 % (1 GHz) de l'onde incidente. Tout près de la peau (à moins de 12 cm à 300 MHz, 6 cm à 1 GHz), le champ tracé est celui du point voisin.</span><span data-l="en"><b>Slices</b>: at 100 MHz, the horizontal slice and the slice along the axis come from the high-fidelity method, the slice across the wings from the high-frequency method; between the two, the difference is 0.2% of the incident wave more than 3 m from the aircraft and 0.7% between 0.3 and 1 m. At 300 MHz and 1 GHz, all slices come from the high-frequency method. Internal check: inside the aircraft, where the field must vanish, the median remainder is at most 1.1% (100 MHz), 0.3% (300 MHz) and 0.1% (1 GHz) of the incident wave. Very close to the skin (within 12 cm at 300 MHz, 6 cm at 1 GHz), the plotted field is that of the neighbouring point.</span></li>
+    <li><span data-l="fr"><b>Limite à 1 GHz</b> : la surface est faite de triangles plats d'environ 25 cm, presque une longueur d'onde. Selon le code, cela peut ajouter jusqu'à environ 11 % sur l'écho par rapport à un avion bien lisse. À cette fréquence, rien n'a été comparé à une autre méthode.</span><span data-l="en"><b>Limit at 1 GHz</b>: the surface is made of flat triangles about 25 cm across, almost one wavelength. According to the code, this may add up to about 11% to the echo compared with a smooth aircraft. At this frequency, nothing was compared with another method.</span></li>
   </ul>
   <p class="retour"><a href="#cas"><span data-l="fr">← Tous les cas</span><span data-l="en">← All case studies</span></a></p>
   </div>
