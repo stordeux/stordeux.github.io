@@ -169,6 +169,8 @@ ul.docs.pdfs li a::before {
   background: linear-gradient(135deg, var(--warm), #e0552f); border-radius: 6px; padding: .55rem .45rem;
 }
 ul.docs.pdfs li a:hover { text-decoration: none; }
+ul.docs.pdfs li a.autre { display: inline; font-weight: 400; font-size: .9em; }
+ul.docs.pdfs li a.autre::before { content: none; }
 
 /* Parcours : frise */
 dl.cv { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0 1.25rem; margin: 0; }
